@@ -257,5 +257,20 @@
       "chen08209/FlClash"
     ],
     "initial": false
+  },
+  {
+    "at": "2026-11-30 17:50",
+    "total": 423,
+    "added": [
+      "16159910/dongqing-os",
+      "google-gemini/demolab",
+      "harry0703/MoneyPrinterTurbo",
+      "sol1560/Captae",
+      "xikhar/papercraft"
+    ],
+    "removed": [
+      "crhywun/g1-acq"
+    ],
+    "initial": false
   }
 ]
