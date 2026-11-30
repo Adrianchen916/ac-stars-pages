@@ -1,7 +1,7 @@
 {
   "account": "Adrianchen916",
   "source": "https://api.github.com/users/Adrianchen916/starred",
-  "synced_at": "2026-11-23 17:01",
+  "synced_at": "2026-11-30 10:53",
   "categories": [
     "AI 编程与模型工具",
     "Agent 框架与通用 Skills",
@@ -22,6 +22,496 @@
   ],
   "repositories": [
     {
+      "name": "wm-1688/dsh-workbench",
+      "url": "https://github.com/wm-1688/dsh-workbench",
+      "description": "公众号创作工作台 · DSH 插件：选题 → 写稿 → 审稿 → 排版 → 配图 全流程",
+      "description_source": "GitHub 简介",
+      "category": "写作、运营与内容采集",
+      "tags": [
+        "公众号"
+      ],
+      "language": "Python",
+      "stars": 52,
+      "archived": false,
+      "pushed_at": "2026-11-24T07:39:31Z",
+      "topics": [],
+      "rank": 1,
+      "needs_review": false
+    },
+    {
+      "name": "ll0402733-sys/X-MingLin_Crypto",
+      "url": "https://github.com/ll0402733-sys/X-MingLin_Crypto",
+      "description": "免费单店商城社区版",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "TypeScript",
+      "stars": 16,
+      "archived": false,
+      "pushed_at": "2026-11-29T11:59:17Z",
+      "topics": [],
+      "rank": 2,
+      "needs_review": true
+    },
+    {
+      "name": "komari-monitor/komari",
+      "url": "https://github.com/komari-monitor/komari",
+      "description": "A simple server monitor tool.",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "Go",
+      "stars": 7356,
+      "archived": false,
+      "pushed_at": "2026-11-25T14:24:06Z",
+      "topics": [
+        "monitoring",
+        "monitoring-tool",
+        "remote-control"
+      ],
+      "rank": 3,
+      "needs_review": true
+    },
+    {
+      "name": "jasonbitsmith/muse-skills",
+      "url": "https://github.com/jasonbitsmith/muse-skills",
+      "description": "300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用",
+      "description_source": "GitHub 简介",
+      "category": "Agent 框架与通用 Skills",
+      "tags": [
+        "Skill"
+      ],
+      "language": null,
+      "stars": 815,
+      "archived": false,
+      "pushed_at": "2026-10-20T05:44:36Z",
+      "topics": [],
+      "rank": 4,
+      "needs_review": false
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+      "description_source": "GitHub 简介",
+      "category": "办公、文档与演示",
+      "tags": [
+        "Skill"
+      ],
+      "language": "Python",
+      "stars": 341,
+      "archived": false,
+      "pushed_at": "2026-11-28T03:53:55Z",
+      "topics": [],
+      "rank": 5,
+      "needs_review": false
+    },
+    {
+      "name": "AZeC4/TelegramGroup",
+      "url": "https://github.com/AZeC4/TelegramGroup",
+      "description": "2026最新悄咪咪收集的10000+个Telegram群合集，附全网最有趣好用的机器人BOT🤖【dianbaodaohang.com】",
+      "description_source": "GitHub 简介",
+      "category": "学习、生活与资源导航",
+      "tags": [],
+      "language": null,
+      "stars": 24599,
+      "archived": false,
+      "pushed_at": "2026-11-01T09:54:32Z",
+      "topics": [
+        "telegram",
+        "telegram-api",
+        "telegram-bot",
+        "telegram-bot-api",
+        "telegram-bots",
+        "telegram-channel",
+        "telegramgroups"
+      ],
+      "rank": 6,
+      "needs_review": false
+    },
+    {
+      "name": "cheercheung/awesome-magi-2-usecases",
+      "url": "https://github.com/cheercheung/awesome-magi-2-usecases",
+      "description": "MAGI-2 video use cases, original prompts and model comparisons for creative workflows.",
+      "description_source": "GitHub 简介",
+      "category": "视频、动画与短剧",
+      "tags": [],
+      "language": null,
+      "stars": 6,
+      "archived": false,
+      "pushed_at": "2026-11-30T02:09:45Z",
+      "topics": [
+        "ai-video",
+        "blender",
+        "evolink",
+        "image-to-video",
+        "magi-2",
+        "prompts",
+        "sand-ai",
+        "use-cases",
+        "video-generation"
+      ],
+      "rank": 7,
+      "needs_review": false
+    },
+    {
+      "name": "hoochanlon/fq-book",
+      "url": "https://github.com/hoochanlon/fq-book",
+      "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
+      "description_source": "GitHub 简介",
+      "category": "网络、代理与连接工具",
+      "tags": [],
+      "language": "Shell",
+      "stars": 9341,
+      "archived": false,
+      "pushed_at": "2026-11-29T07:08:57Z",
+      "topics": [
+        "deep-web",
+        "digital-certificate",
+        "fq-book",
+        "gfw",
+        "https",
+        "ip-blocking",
+        "ipfs",
+        "proxy",
+        "rst",
+        "shadowsocks",
+        "ssh",
+        "ssr",
+        "tcp",
+        "tunnel",
+        "vpn"
+      ],
+      "rank": 8,
+      "needs_review": false
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "description_source": "GitHub 简介",
+      "category": "视觉设计、图表与 3D",
+      "tags": [
+        "公众号",
+        "Codex",
+        "Claude"
+      ],
+      "language": "TypeScript",
+      "stars": 3668,
+      "archived": false,
+      "pushed_at": "2026-11-29T20:28:37Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "rank": 9,
+      "needs_review": false
+    },
+    {
+      "name": "huangserva/manhattan-free-roam",
+      "url": "https://github.com/huangserva/manhattan-free-roam",
+      "description": "Midtown Manhattan you can walk, drive and fly through in the browser (Three.js + OpenStreetMap), plus the Blender pipeline that rendered it as a 60-second 2K film.",
+      "description_source": "GitHub 简介",
+      "category": "视频、动画与短剧",
+      "tags": [],
+      "language": "JavaScript",
+      "stars": 117,
+      "archived": false,
+      "pushed_at": "2026-11-26T12:33:55Z",
+      "topics": [
+        "ai-generated",
+        "blender",
+        "cycles",
+        "manhattan",
+        "openstreetmap",
+        "threejs",
+        "webgl"
+      ],
+      "rank": 10,
+      "needs_review": false
+    },
+    {
+      "name": "crhywun/g1-acq",
+      "url": "https://github.com/crhywun/g1-acq",
+      "description": "",
+      "description_source": "未提供",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "JavaScript",
+      "stars": 1903,
+      "archived": false,
+      "pushed_at": "2026-11-29T14:53:32Z",
+      "topics": [],
+      "rank": 11,
+      "needs_review": true
+    },
+    {
+      "name": "nickrunning/wechat-selkies",
+      "url": "https://github.com/nickrunning/wechat-selkies",
+      "description": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。",
+      "description_source": "GitHub 简介",
+      "category": "自托管、云服务与开发资源",
+      "tags": [
+        "Skill",
+        "公众号"
+      ],
+      "language": "Python",
+      "stars": 4604,
+      "archived": false,
+      "pushed_at": "2026-11-30T02:31:25Z",
+      "topics": [
+        "docker",
+        "qq",
+        "vnc",
+        "web",
+        "wechat"
+      ],
+      "rank": 12,
+      "needs_review": false
+    },
+    {
+      "name": "kejimip/kvmswitch",
+      "url": "https://github.com/kejimip/kvmswitch",
+      "description": "",
+      "description_source": "未提供",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "Go",
+      "stars": 9,
+      "archived": false,
+      "pushed_at": "2026-11-25T08:15:52Z",
+      "topics": [],
+      "rank": 13,
+      "needs_review": true
+    },
+    {
+      "name": "irenerachel/azhen-blue-mg-video",
+      "url": "https://github.com/irenerachel/azhen-blue-mg-video",
+      "description": "自定义 IP 角色的蓝色 MG 口播视频 Skill，支持 15 秒预览与 2K 导出",
+      "description_source": "GitHub 简介",
+      "category": "视频、动画与短剧",
+      "tags": [
+        "Skill"
+      ],
+      "language": "HTML",
+      "stars": 16,
+      "archived": false,
+      "pushed_at": "2026-11-18T13:03:35Z",
+      "topics": [],
+      "rank": 14,
+      "needs_review": false
+    },
+    {
+      "name": "jianzhichu/dysync.net",
+      "url": "https://github.com/jianzhichu/dysync.net",
+      "description": "视频同步工具",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "C#",
+      "stars": 226,
+      "archived": false,
+      "pushed_at": "2026-10-24T05:47:04Z",
+      "topics": [],
+      "rank": 15,
+      "needs_review": true
+    },
+    {
+      "name": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "Go",
+      "stars": 4470,
+      "archived": false,
+      "pushed_at": "2026-11-27T18:11:32Z",
+      "topics": [
+        "gemini",
+        "gemini-api"
+      ],
+      "rank": 16,
+      "needs_review": true
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "description_source": "GitHub 简介",
+      "category": "学习、生活与资源导航",
+      "tags": [],
+      "language": "CSS",
+      "stars": 8373,
+      "archived": false,
+      "pushed_at": "2026-11-29T03:52:04Z",
+      "topics": [
+        "awesome",
+        "jobleap"
+      ],
+      "rank": 17,
+      "needs_review": false
+    },
+    {
+      "name": "yilujian/easy-writing",
+      "url": "https://github.com/yilujian/easy-writing",
+      "description": "易创：纯本地、开源的 AI 网文写作桌面软件，支持小说创作、AI 辅助写作、BYOK 与自定义提示词。",
+      "description_source": "GitHub 简介",
+      "category": "写作、运营与内容采集",
+      "tags": [],
+      "language": "Vue",
+      "stars": 988,
+      "archived": false,
+      "pushed_at": "2026-11-03T13:21:30Z",
+      "topics": [
+        "ai-writing",
+        "ai-writing-assistant",
+        "byok",
+        "creative-writing",
+        "desktop-app",
+        "local-first",
+        "novel-writing",
+        "openai-compatible",
+        "tauri",
+        "vue3",
+        "web-novel",
+        "writing-tools"
+      ],
+      "rank": 18,
+      "needs_review": false
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "description_source": "GitHub 简介",
+      "category": "Agent 框架与通用 Skills",
+      "tags": [],
+      "language": "Python",
+      "stars": 68265,
+      "archived": false,
+      "pushed_at": "2026-11-20T10:05:15Z",
+      "topics": [],
+      "rank": 19,
+      "needs_review": false
+    },
+    {
+      "name": "jaxxchen003/muse-use-cases",
+      "url": "https://github.com/jaxxchen003/muse-use-cases",
+      "description": "Meta 个人 AI 智能体 Muse 的真实高价值玩法合集。 收录标准：只收录 X（Twitter）上的真实用户分享，优先收录结果明确、有数字、可复制的案例。",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": null,
+      "stars": 188,
+      "archived": false,
+      "pushed_at": "2026-11-29T16:37:15Z",
+      "topics": [],
+      "rank": 20,
+      "needs_review": true
+    },
+    {
+      "name": "HeyChengC/wallstreet-explainer",
+      "url": "https://github.com/HeyChengC/wallstreet-explainer",
+      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
+      "description_source": "GitHub 简介",
+      "category": "视频、动画与短剧",
+      "tags": [
+        "Skill"
+      ],
+      "language": "JavaScript",
+      "stars": 1414,
+      "archived": false,
+      "pushed_at": "2026-11-20T12:35:00Z",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "douyin",
+        "explainer-video",
+        "finance",
+        "motion-graphics",
+        "short-video",
+        "skill",
+        "text-to-video",
+        "video-editing",
+        "video-generation"
+      ],
+      "rank": 21,
+      "needs_review": false
+    },
+    {
+      "name": "abue-ammar/tinycast",
+      "url": "https://github.com/abue-ammar/tinycast",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "description_source": "GitHub 简介",
+      "category": "桌面、系统与实用工具",
+      "tags": [
+        "macOS"
+      ],
+      "language": "Swift",
+      "stars": 10085,
+      "archived": false,
+      "pushed_at": "2026-11-29T19:07:30Z",
+      "topics": [
+        "app-launcher",
+        "clipboard-manager",
+        "macos",
+        "macos-launcher",
+        "menubar-app",
+        "native-macos",
+        "productivity",
+        "swift",
+        "window-manager"
+      ],
+      "rank": 22,
+      "needs_review": false
+    },
+    {
+      "name": "tw93/Kaku",
+      "url": "https://github.com/tw93/Kaku",
+      "description": "A fast, AI-friendly Mac terminal.",
+      "description_source": "GitHub 简介",
+      "category": "待确认用途",
+      "tags": [],
+      "language": "Rust",
+      "stars": 6274,
+      "archived": false,
+      "pushed_at": "2026-11-29T03:04:17Z",
+      "topics": [
+        "ai-coding",
+        "macos",
+        "rust",
+        "serial",
+        "terminal",
+        "terminal-app",
+        "terminal-emulator",
+        "vibe-coding"
+      ],
+      "rank": 23,
+      "needs_review": true
+    },
+    {
       "name": "garycaogan/gary-content-workbench",
       "url": "https://github.com/garycaogan/gary-content-workbench",
       "description": "内容工作台：AI 只摘你自己的原话提炼选题、照你的写法起底稿，划词批注改稿，一键推进公众号 / X 长文 / 知识星球草稿箱，生成小红书图文，飞书原地留档。",
@@ -32,7 +522,7 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 83,
+      "stars": 87,
       "archived": false,
       "pushed_at": "2026-11-16T03:14:21Z",
       "topics": [
@@ -44,7 +534,7 @@
         "xiaohongshu",
         "zsxq"
       ],
-      "rank": 1,
+      "rank": 24,
       "needs_review": false
     },
     {
@@ -59,7 +549,7 @@
         "小红书"
       ],
       "language": "JavaScript",
-      "stars": 735,
+      "stars": 751,
       "archived": false,
       "pushed_at": "2026-11-09T10:54:15Z",
       "topics": [
@@ -74,7 +564,7 @@
         "wechat",
         "xiaohongshu"
       ],
-      "rank": 2,
+      "rank": 25,
       "needs_review": false
     },
     {
@@ -90,11 +580,11 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 409,
+      "stars": 410,
       "archived": false,
-      "pushed_at": "2026-11-05T04:55:17Z",
+      "pushed_at": "2026-11-24T13:15:08Z",
       "topics": [],
-      "rank": 3,
+      "rank": 26,
       "needs_review": false
     },
     {
@@ -105,11 +595,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": null,
-      "stars": 19545,
+      "stars": 23654,
       "archived": false,
-      "pushed_at": "2026-11-16T11:55:42Z",
+      "pushed_at": "2026-11-25T22:17:08Z",
       "topics": [],
-      "rank": 4,
+      "rank": 27,
       "needs_review": true
     },
     {
@@ -120,7 +610,7 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "JavaScript",
-      "stars": 3521,
+      "stars": 3536,
       "archived": false,
       "pushed_at": "2026-11-08T12:05:59Z",
       "topics": [
@@ -130,7 +620,7 @@
         "github-repos",
         "resources"
       ],
-      "rank": 5,
+      "rank": 28,
       "needs_review": false
     },
     {
@@ -147,7 +637,7 @@
       "archived": false,
       "pushed_at": "2026-10-28T10:32:40Z",
       "topics": [],
-      "rank": 6,
+      "rank": 29,
       "needs_review": false
     },
     {
@@ -161,38 +651,12 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 35372,
+      "stars": 35538,
       "archived": false,
       "pushed_at": "2026-07-08T00:17:31Z",
       "topics": [],
-      "rank": 7,
+      "rank": 30,
       "needs_review": true
-    },
-    {
-      "name": "anomalyco/hex",
-      "url": "https://github.com/anomalyco/hex",
-      "description": "Local voice dictation for mac, windows and linux",
-      "description_source": "GitHub 简介",
-      "category": "音频、语音与翻译",
-      "tags": [
-        "Windows"
-      ],
-      "language": "Rust",
-      "stars": 8191,
-      "archived": false,
-      "pushed_at": "2026-11-23T08:59:38Z",
-      "topics": [
-        "dictation",
-        "linux",
-        "local-first",
-        "macos",
-        "rust",
-        "speech-recognition",
-        "speech-to-text",
-        "voice-control"
-      ],
-      "rank": 8,
-      "needs_review": false
     },
     {
       "name": "kunkundi/crossdesk",
@@ -202,9 +666,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "C++",
-      "stars": 6306,
+      "stars": 9348,
       "archived": false,
-      "pushed_at": "2026-11-22T23:24:54Z",
+      "pushed_at": "2026-11-29T21:13:41Z",
       "topics": [
         "cli",
         "cplusplus",
@@ -221,7 +685,7 @@
         "webrtc",
         "xmake"
       ],
-      "rank": 9,
+      "rank": 31,
       "needs_review": false
     },
     {
@@ -232,11 +696,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Rust",
-      "stars": 34382,
+      "stars": 34462,
       "archived": false,
-      "pushed_at": "2026-11-21T03:11:27Z",
+      "pushed_at": "2026-11-25T06:25:02Z",
       "topics": [],
-      "rank": 10,
+      "rank": 32,
       "needs_review": true
     },
     {
@@ -250,7 +714,7 @@
         "Codex"
       ],
       "language": null,
-      "stars": 13327,
+      "stars": 13389,
       "archived": false,
       "pushed_at": "2026-10-27T01:41:18Z",
       "topics": [
@@ -262,7 +726,7 @@
         "image-generation",
         "xiaohei"
       ],
-      "rank": 11,
+      "rank": 33,
       "needs_review": false
     },
     {
@@ -275,9 +739,9 @@
         "Windows"
       ],
       "language": "C++",
-      "stars": 60596,
+      "stars": 63304,
       "archived": false,
-      "pushed_at": "2026-11-23T08:39:02Z",
+      "pushed_at": "2026-11-30T02:47:22Z",
       "topics": [
         "anyps5",
         "dynamic-library",
@@ -287,7 +751,7 @@
         "spir-v",
         "vulkan"
       ],
-      "rank": 12,
+      "rank": 34,
       "needs_review": true
     },
     {
@@ -298,9 +762,9 @@
       "category": "待确认用途",
       "tags": [],
       "language": "TypeScript",
-      "stars": 16956,
+      "stars": 17029,
       "archived": false,
-      "pushed_at": "2026-09-10T22:30:37Z",
+      "pushed_at": "2026-11-29T11:04:42Z",
       "topics": [
         "admin-dashboard",
         "admin-panel",
@@ -308,7 +772,7 @@
         "shadcn-admin",
         "shadcn-ui"
       ],
-      "rank": 13,
+      "rank": 35,
       "needs_review": true
     },
     {
@@ -319,11 +783,11 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2370,
+      "stars": 3266,
       "archived": false,
-      "pushed_at": "2026-11-20T15:30:35Z",
+      "pushed_at": "2026-11-27T09:41:16Z",
       "topics": [],
-      "rank": 14,
+      "rank": 36,
       "needs_review": false
     },
     {
@@ -334,16 +798,16 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Go",
-      "stars": 90732,
+      "stars": 91042,
       "archived": false,
-      "pushed_at": "2026-11-23T03:47:43Z",
+      "pushed_at": "2026-11-30T01:04:10Z",
       "topics": [
         "go",
         "p2p",
         "peer-to-peer",
         "synchronization"
       ],
-      "rank": 15,
+      "rank": 37,
       "needs_review": true
     },
     {
@@ -356,11 +820,11 @@
         "Claude"
       ],
       "language": "Go",
-      "stars": 7898,
+      "stars": 9444,
       "archived": false,
-      "pushed_at": "2026-11-23T08:54:34Z",
+      "pushed_at": "2026-11-30T02:18:31Z",
       "topics": [],
-      "rank": 16,
+      "rank": 38,
       "needs_review": false
     },
     {
@@ -373,7 +837,7 @@
         "公众号"
       ],
       "language": "Python",
-      "stars": 365,
+      "stars": 414,
       "archived": false,
       "pushed_at": "2026-11-23T03:29:37Z",
       "topics": [
@@ -385,22 +849,23 @@
         "wechat",
         "wechat-bot"
       ],
-      "rank": 17,
+      "rank": 39,
       "needs_review": false
     },
     {
       "name": "zephyr4123/snug",
       "url": "https://github.com/zephyr4123/snug",
-      "description": "让远程 Mac 在任意设备上获得原生级体验。专为 UU远程 打造的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make UU Remote native on any device: a dedicated screen for every phone, tablet and computer, with native touch gestures and an App Library.",
+      "description": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library.",
       "description_source": "GitHub 简介",
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Swift",
-      "stars": 1381,
+      "stars": 1615,
       "archived": false,
-      "pushed_at": "2026-11-22T13:22:58Z",
+      "pushed_at": "2026-11-27T15:34:36Z",
       "topics": [
         "android",
+        "crossdesk",
         "gestures",
         "ipad",
         "iphone",
@@ -411,6 +876,7 @@
         "productivity",
         "remote-control",
         "remote-desktop",
+        "sunlogin",
         "swift",
         "swiftui",
         "tablet",
@@ -418,7 +884,7 @@
         "virtual-display",
         "window-management"
       ],
-      "rank": 18,
+      "rank": 40,
       "needs_review": false
     },
     {
@@ -429,11 +895,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": null,
-      "stars": 1949,
+      "stars": 1957,
       "archived": false,
       "pushed_at": "2026-03-09T03:53:02Z",
       "topics": [],
-      "rank": 19,
+      "rank": 41,
       "needs_review": true
     },
     {
@@ -446,7 +912,7 @@
         "Obsidian"
       ],
       "language": null,
-      "stars": 6266,
+      "stars": 6698,
       "archived": false,
       "pushed_at": "2026-01-09T00:01:53Z",
       "topics": [
@@ -455,7 +921,7 @@
         "obsidian-md",
         "obsidian-vault"
       ],
-      "rank": 20,
+      "rank": 42,
       "needs_review": false
     },
     {
@@ -468,9 +934,9 @@
         "小红书"
       ],
       "language": "JavaScript",
-      "stars": 1904,
+      "stars": 2461,
       "archived": false,
-      "pushed_at": "2026-11-23T07:51:11Z",
+      "pushed_at": "2026-11-28T15:19:47Z",
       "topics": [
         "automation",
         "chrome-extension",
@@ -479,7 +945,7 @@
         "feishu",
         "social-media"
       ],
-      "rank": 21,
+      "rank": 43,
       "needs_review": false
     },
     {
@@ -492,11 +958,11 @@
         "Skill"
       ],
       "language": null,
-      "stars": 250,
+      "stars": 273,
       "archived": false,
       "pushed_at": "2026-11-19T02:15:04Z",
       "topics": [],
-      "rank": 22,
+      "rank": 44,
       "needs_review": false
     },
     {
@@ -507,11 +973,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 598,
+      "stars": 666,
       "archived": false,
-      "pushed_at": "2026-11-23T07:14:05Z",
+      "pushed_at": "2026-11-25T17:01:10Z",
       "topics": [],
-      "rank": 23,
+      "rank": 45,
       "needs_review": false
     },
     {
@@ -522,7 +988,7 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 240,
+      "stars": 249,
       "archived": false,
       "pushed_at": "2026-11-20T16:57:15Z",
       "topics": [
@@ -536,7 +1002,7 @@
         "wxt",
         "youtube-subtitles"
       ],
-      "rank": 24,
+      "rank": 46,
       "needs_review": false
     },
     {
@@ -549,14 +1015,14 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 2144,
+      "stars": 2220,
       "archived": false,
-      "pushed_at": "2026-10-03T01:36:20Z",
+      "pushed_at": "2026-11-24T10:49:52Z",
       "topics": [
         "ai",
         "skills"
       ],
-      "rank": 25,
+      "rank": 47,
       "needs_review": false
     },
     {
@@ -569,9 +1035,9 @@
         "公众号"
       ],
       "language": "Java",
-      "stars": 40592,
+      "stars": 40700,
       "archived": false,
-      "pushed_at": "2026-11-22T13:02:17Z",
+      "pushed_at": "2026-11-29T14:55:55Z",
       "topics": [
         "flowable",
         "mybatis-plus",
@@ -582,7 +1048,7 @@
         "springboot",
         "vue"
       ],
-      "rank": 26,
+      "rank": 48,
       "needs_review": true
     },
     {
@@ -593,9 +1059,9 @@
       "category": "待确认用途",
       "tags": [],
       "language": "TypeScript",
-      "stars": 61352,
+      "stars": 61671,
       "archived": false,
-      "pushed_at": "2026-11-23T08:59:33Z",
+      "pushed_at": "2026-11-29T18:52:55Z",
       "topics": [
         "crm",
         "crm-system",
@@ -615,7 +1081,7 @@
         "typescript",
         "web"
       ],
-      "rank": 27,
+      "rank": 49,
       "needs_review": true
     },
     {
@@ -630,7 +1096,7 @@
       "archived": false,
       "pushed_at": "2026-11-11T04:54:05Z",
       "topics": [],
-      "rank": 28,
+      "rank": 50,
       "needs_review": true
     },
     {
@@ -641,11 +1107,11 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 121,
+      "stars": 140,
       "archived": false,
       "pushed_at": "2026-11-20T08:27:15Z",
       "topics": [],
-      "rank": 29,
+      "rank": 51,
       "needs_review": false
     },
     {
@@ -658,11 +1124,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 1460,
+      "stars": 1573,
       "archived": false,
-      "pushed_at": "2026-11-22T11:04:33Z",
+      "pushed_at": "2026-11-24T03:11:45Z",
       "topics": [],
-      "rank": 30,
+      "rank": 52,
       "needs_review": false
     },
     {
@@ -673,15 +1139,15 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Python",
-      "stars": 27171,
+      "stars": 27270,
       "archived": false,
-      "pushed_at": "2026-11-19T17:50:27Z",
+      "pushed_at": "2026-11-26T09:54:39Z",
       "topics": [
         "cjk",
         "font",
         "typeface"
       ],
-      "rank": 31,
+      "rank": 53,
       "needs_review": true
     },
     {
@@ -695,9 +1161,9 @@
         "Obsidian"
       ],
       "language": "Shell",
-      "stars": 53509,
+      "stars": 55077,
       "archived": false,
-      "pushed_at": "2026-11-20T19:22:47Z",
+      "pushed_at": "2026-11-26T17:50:16Z",
       "topics": [
         "agents",
         "agentskills",
@@ -720,7 +1186,7 @@
         "opencode",
         "skills"
       ],
-      "rank": 32,
+      "rank": 54,
       "needs_review": false
     },
     {
@@ -737,7 +1203,7 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 545,
+      "stars": 598,
       "archived": false,
       "pushed_at": "2026-11-23T05:33:49Z",
       "topics": [
@@ -762,7 +1228,7 @@
         "whisper",
         "xiaohongshu"
       ],
-      "rank": 33,
+      "rank": 55,
       "needs_review": false
     },
     {
@@ -773,7 +1239,7 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2507,
+      "stars": 2614,
       "archived": false,
       "pushed_at": "2026-11-22T12:59:28Z",
       "topics": [
@@ -785,7 +1251,7 @@
         "vtuber",
         "webgl"
       ],
-      "rank": 34,
+      "rank": 56,
       "needs_review": false
     },
     {
@@ -796,11 +1262,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 128,
+      "stars": 131,
       "archived": false,
       "pushed_at": "2026-11-01T14:44:38Z",
       "topics": [],
-      "rank": 35,
+      "rank": 57,
       "needs_review": true
     },
     {
@@ -811,7 +1277,7 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "JavaScript",
-      "stars": 1678,
+      "stars": 1778,
       "archived": false,
       "pushed_at": "2026-11-18T14:29:36Z",
       "topics": [
@@ -821,7 +1287,7 @@
         "dsh-plugin",
         "xiaohongshu"
       ],
-      "rank": 36,
+      "rank": 58,
       "needs_review": false
     },
     {
@@ -835,9 +1301,9 @@
         "Windows"
       ],
       "language": "JavaScript",
-      "stars": 292,
+      "stars": 314,
       "archived": false,
-      "pushed_at": "2026-11-23T08:05:57Z",
+      "pushed_at": "2026-11-30T02:08:51Z",
       "topics": [
         "electron",
         "exif",
@@ -852,7 +1318,7 @@
         "raw",
         "windows"
       ],
-      "rank": 37,
+      "rank": 59,
       "needs_review": false
     },
     {
@@ -865,9 +1331,9 @@
         "Windows"
       ],
       "language": "Rust",
-      "stars": 16958,
+      "stars": 19556,
       "archived": false,
-      "pushed_at": "2026-11-23T07:35:15Z",
+      "pushed_at": "2026-11-30T02:16:10Z",
       "topics": [
         "bittorrent-client",
         "debrid",
@@ -890,7 +1356,7 @@
         "youtube-downloader",
         "yt-dlp"
       ],
-      "rank": 38,
+      "rank": 60,
       "needs_review": false
     },
     {
@@ -901,9 +1367,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Rust",
-      "stars": 2748,
+      "stars": 3464,
       "archived": false,
-      "pushed_at": "2026-11-22T11:26:26Z",
+      "pushed_at": "2026-11-29T11:57:59Z",
       "topics": [
         "audio-sharing",
         "barrier-alternative",
@@ -922,13 +1388,13 @@
         "universal-control",
         "windows"
       ],
-      "rank": 39,
+      "rank": 61,
       "needs_review": false
     },
     {
       "name": "duyunzhoudyz/dyz-gongwen-skills",
       "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
-      "description": "公文写作 Skills｜AI 公文写作助手：防编造、守保密、GB/T 9704 一键排版，覆盖 22 种文书，支持 Claude Code / Codex / Cursor",
+      "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
       "description_source": "GitHub 简介",
       "category": "写作、运营与内容采集",
       "tags": [
@@ -937,13 +1403,13 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 958,
+      "stars": 997,
       "archived": false,
-      "pushed_at": "2026-11-22T11:40:43Z",
+      "pushed_at": "2026-11-26T18:09:40Z",
       "topics": [
         "agent-skills",
         "ai-writing",
-        "ai-writing-tool",
+        "air-gapped",
         "chinese-official-document",
         "chinese-writing",
         "claude-code-skill",
@@ -952,16 +1418,17 @@
         "cursor",
         "deepseek",
         "docx",
+        "gb-t-9704",
         "gongwen",
-        "gongwen-writing",
         "government",
         "llm-prompts",
         "office-automation",
         "official-document",
-        "official-document-writing",
-        "skills"
+        "offline",
+        "skills",
+        "xinchuang"
       ],
-      "rank": 40,
+      "rank": 62,
       "needs_review": false
     },
     {
@@ -972,11 +1439,11 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Kotlin",
-      "stars": 13036,
+      "stars": 13643,
       "archived": false,
-      "pushed_at": "2026-11-23T02:51:58Z",
+      "pushed_at": "2026-11-30T01:59:38Z",
       "topics": [],
-      "rank": 41,
+      "rank": 63,
       "needs_review": false
     },
     {
@@ -989,7 +1456,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 1229,
+      "stars": 1234,
       "archived": false,
       "pushed_at": "2026-11-12T14:05:39Z",
       "topics": [
@@ -998,7 +1465,7 @@
         "crypto",
         "skills"
       ],
-      "rank": 42,
+      "rank": 64,
       "needs_review": false
     },
     {
@@ -1009,11 +1476,11 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": null,
-      "stars": 532,
+      "stars": 554,
       "archived": false,
       "pushed_at": "2026-11-05T05:09:38Z",
       "topics": [],
-      "rank": 43,
+      "rank": 65,
       "needs_review": false
     },
     {
@@ -1024,7 +1491,7 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Vue",
-      "stars": 12262,
+      "stars": 12402,
       "archived": false,
       "pushed_at": "2026-10-16T16:21:15Z",
       "topics": [
@@ -1035,7 +1502,7 @@
         "typing-practice",
         "typingspeedtest"
       ],
-      "rank": 44,
+      "rank": 66,
       "needs_review": true
     },
     {
@@ -1046,9 +1513,9 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "TypeScript",
-      "stars": 6344,
+      "stars": 6851,
       "archived": false,
-      "pushed_at": "2026-11-23T01:13:36Z",
+      "pushed_at": "2026-11-30T01:08:31Z",
       "topics": [
         "ai-agents",
         "automation",
@@ -1062,7 +1529,7 @@
         "typescript",
         "workflow"
       ],
-      "rank": 45,
+      "rank": 67,
       "needs_review": false
     },
     {
@@ -1075,11 +1542,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 2098,
+      "stars": 2146,
       "archived": false,
       "pushed_at": "2026-11-20T02:31:47Z",
       "topics": [],
-      "rank": 46,
+      "rank": 68,
       "needs_review": false
     },
     {
@@ -1092,9 +1559,9 @@
         "自托管"
       ],
       "language": "TypeScript",
-      "stars": 30784,
+      "stars": 30947,
       "archived": false,
-      "pushed_at": "2026-11-22T23:25:27Z",
+      "pushed_at": "2026-11-29T19:40:40Z",
       "topics": [
         "bookmark-manager",
         "bookmarks",
@@ -1104,7 +1571,7 @@
         "read-it-later",
         "self-hosted"
       ],
-      "rank": 47,
+      "rank": 69,
       "needs_review": false
     },
     {
@@ -1115,11 +1582,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "JavaScript",
-      "stars": 266,
+      "stars": 271,
       "archived": false,
       "pushed_at": "2026-11-09T05:42:34Z",
       "topics": [],
-      "rank": 48,
+      "rank": 70,
       "needs_review": true
     },
     {
@@ -1132,11 +1599,11 @@
         "小红书"
       ],
       "language": "PHP",
-      "stars": 1351,
+      "stars": 1399,
       "archived": false,
       "pushed_at": "2026-11-12T11:27:13Z",
       "topics": [],
-      "rank": 49,
+      "rank": 71,
       "needs_review": false
     },
     {
@@ -1149,9 +1616,9 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 2313,
+      "stars": 2387,
       "archived": false,
-      "pushed_at": "2026-11-12T10:26:50Z",
+      "pushed_at": "2026-11-29T13:39:23Z",
       "topics": [
         "cache-cleaner",
         "developer-tools",
@@ -1168,20 +1635,20 @@
         "system-data",
         "xcode"
       ],
-      "rank": 50,
+      "rank": 72,
       "needs_review": false
     },
     {
       "name": "DeanChensj/jiangshan-map",
       "url": "https://github.com/DeanChensj/jiangshan-map",
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "description_source": "GitHub 简介",
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "JavaScript",
-      "stars": 8897,
+      "stars": 9639,
       "archived": false,
-      "pushed_at": "2026-11-23T06:44:35Z",
+      "pushed_at": "2026-11-29T14:04:59Z",
       "topics": [
         "ancient-china",
         "cartography",
@@ -1194,7 +1661,7 @@
         "historical-map",
         "interactive-map"
       ],
-      "rank": 51,
+      "rank": 73,
       "needs_review": false
     },
     {
@@ -1205,7 +1672,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 3377,
+      "stars": 3575,
       "archived": false,
       "pushed_at": "2026-11-22T12:20:20Z",
       "topics": [
@@ -1214,7 +1681,7 @@
         "workbuddy",
         "workbuddy-ai"
       ],
-      "rank": 52,
+      "rank": 74,
       "needs_review": false
     },
     {
@@ -1227,11 +1694,11 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 105,
+      "stars": 110,
       "archived": false,
       "pushed_at": "2026-10-30T08:14:40Z",
       "topics": [],
-      "rank": 53,
+      "rank": 75,
       "needs_review": false
     },
     {
@@ -1244,11 +1711,11 @@
         "Skill"
       ],
       "language": "HTML",
-      "stars": 554,
+      "stars": 568,
       "archived": false,
       "pushed_at": "2026-11-06T01:08:22Z",
       "topics": [],
-      "rank": 54,
+      "rank": 76,
       "needs_review": false
     },
     {
@@ -1262,7 +1729,7 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 126,
+      "stars": 130,
       "archived": false,
       "pushed_at": "2026-10-09T09:37:49Z",
       "topics": [
@@ -1272,7 +1739,7 @@
         "map-animation",
         "travel-video"
       ],
-      "rank": 55,
+      "rank": 77,
       "needs_review": false
     },
     {
@@ -1283,11 +1750,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "JavaScript",
-      "stars": 2429,
+      "stars": 2587,
       "archived": false,
-      "pushed_at": "2026-11-16T06:39:00Z",
+      "pushed_at": "2026-11-25T06:37:33Z",
       "topics": [],
-      "rank": 56,
+      "rank": 78,
       "needs_review": true
     },
     {
@@ -1298,11 +1765,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "JavaScript",
-      "stars": 168,
+      "stars": 177,
       "archived": false,
       "pushed_at": "2026-10-23T16:08:31Z",
       "topics": [],
-      "rank": 57,
+      "rank": 79,
       "needs_review": false
     },
     {
@@ -1317,9 +1784,9 @@
         "Claude"
       ],
       "language": "HTML",
-      "stars": 2491,
+      "stars": 2609,
       "archived": false,
-      "pushed_at": "2026-11-21T15:08:09Z",
+      "pushed_at": "2026-11-29T06:01:43Z",
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -1334,13 +1801,13 @@
         "talking-head",
         "video-production"
       ],
-      "rank": 58,
+      "rank": 80,
       "needs_review": false
     },
     {
       "name": "AIPMAndy/MDskill-Web",
       "url": "https://github.com/AIPMAndy/MDskill-Web",
-      "description": "Markdown 排版工具：33 种主题，一键复制到微信公众号/知乎/掘金，可导出 HTML/图片｜Markdown formatter for WeChat articles",
+      "description": "Markdown 排版工具：33 种主题，一键复制到微信公众号/知乎/掘金，可导出 HTML/图片｜Markdown formatter for WeChat articles ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
       "description_source": "GitHub 简介",
       "category": "写作、运营与内容采集",
       "tags": [
@@ -1348,9 +1815,9 @@
         "公众号"
       ],
       "language": "TypeScript",
-      "stars": 189,
+      "stars": 191,
       "archived": false,
-      "pushed_at": "2026-11-20T01:17:44Z",
+      "pushed_at": "2026-11-27T18:07:32Z",
       "topics": [
         "article",
         "content-creation",
@@ -1370,7 +1837,7 @@
         "wechat-editor",
         "writing-tools"
       ],
-      "rank": 59,
+      "rank": 81,
       "needs_review": false
     },
     {
@@ -1381,11 +1848,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "TypeScript",
-      "stars": 1088,
+      "stars": 1093,
       "archived": false,
       "pushed_at": "2026-11-05T09:11:58Z",
       "topics": [],
-      "rank": 60,
+      "rank": 82,
       "needs_review": true
     },
     {
@@ -1398,11 +1865,11 @@
         "小红书"
       ],
       "language": null,
-      "stars": 1150,
+      "stars": 1159,
       "archived": false,
-      "pushed_at": "2026-07-20T07:41:16Z",
+      "pushed_at": "2026-11-26T08:19:49Z",
       "topics": [],
-      "rank": 61,
+      "rank": 83,
       "needs_review": false
     },
     {
@@ -1413,11 +1880,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Python",
-      "stars": 114,
+      "stars": 117,
       "archived": false,
       "pushed_at": "2026-11-04T07:47:31Z",
       "topics": [],
-      "rank": 62,
+      "rank": 84,
       "needs_review": true
     },
     {
@@ -1430,7 +1897,7 @@
         "Skill"
       ],
       "language": "HTML",
-      "stars": 1032,
+      "stars": 1114,
       "archived": false,
       "pushed_at": "2026-11-05T07:44:48Z",
       "topics": [
@@ -1439,7 +1906,7 @@
         "dsh-plugin",
         "skills"
       ],
-      "rank": 63,
+      "rank": 85,
       "needs_review": false
     },
     {
@@ -1450,15 +1917,15 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 75061,
+      "stars": 76605,
       "archived": false,
-      "pushed_at": "2026-11-23T08:56:36Z",
+      "pushed_at": "2026-11-30T00:11:10Z",
       "topics": [
         "javascript",
         "react",
         "video"
       ],
-      "rank": 64,
+      "rank": 86,
       "needs_review": false
     },
     {
@@ -1476,7 +1943,7 @@
       "archived": false,
       "pushed_at": "2026-08-24T10:02:50Z",
       "topics": [],
-      "rank": 65,
+      "rank": 87,
       "needs_review": false
     },
     {
@@ -1487,11 +1954,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "Go",
-      "stars": 2972,
+      "stars": 3094,
       "archived": false,
-      "pushed_at": "2026-11-10T07:40:37Z",
+      "pushed_at": "2026-11-25T07:27:32Z",
       "topics": [],
-      "rank": 66,
+      "rank": 88,
       "needs_review": true
     },
     {
@@ -1504,9 +1971,9 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 114105,
+      "stars": 115939,
       "archived": false,
-      "pushed_at": "2026-11-22T15:12:07Z",
+      "pushed_at": "2026-11-24T12:25:18Z",
       "topics": [
         "agent-infrastructure",
         "ai-agent",
@@ -1526,7 +1993,7 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "rank": 67,
+      "rank": 89,
       "needs_review": false
     },
     {
@@ -1539,11 +2006,11 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 2000,
+      "stars": 2052,
       "archived": false,
-      "pushed_at": "2026-11-22T17:50:52Z",
+      "pushed_at": "2026-11-23T14:29:04Z",
       "topics": [],
-      "rank": 68,
+      "rank": 90,
       "needs_review": false
     },
     {
@@ -1558,7 +2025,7 @@
       "archived": false,
       "pushed_at": "2026-10-29T11:11:03Z",
       "topics": [],
-      "rank": 69,
+      "rank": 91,
       "needs_review": false
     },
     {
@@ -1569,9 +2036,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "JavaScript",
-      "stars": 202,
+      "stars": 209,
       "archived": false,
-      "pushed_at": "2026-11-23T08:18:24Z",
+      "pushed_at": "2026-11-30T01:22:12Z",
       "topics": [
         "agents",
         "ai-agents",
@@ -1588,7 +2055,7 @@
         "templates",
         "xai"
       ],
-      "rank": 70,
+      "rank": 92,
       "needs_review": false
     },
     {
@@ -1599,9 +2066,9 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 5021,
+      "stars": 5110,
       "archived": false,
-      "pushed_at": "2026-11-07T08:57:32Z",
+      "pushed_at": "2026-11-26T12:07:03Z",
       "topics": [
         "china",
         "chinese",
@@ -1622,7 +2089,7 @@
         "visa",
         "work-visa"
       ],
-      "rank": 71,
+      "rank": 93,
       "needs_review": false
     },
     {
@@ -1633,13 +2100,13 @@
       "category": "待确认用途",
       "tags": [],
       "language": "HTML",
-      "stars": 5515,
+      "stars": 5604,
       "archived": false,
-      "pushed_at": "2026-10-17T05:58:51Z",
+      "pushed_at": "2026-11-26T02:28:55Z",
       "topics": [
         "shadowrocket"
       ],
-      "rank": 72,
+      "rank": 94,
       "needs_review": true
     },
     {
@@ -1677,7 +2144,7 @@
         "timetracking",
         "windows"
       ],
-      "rank": 73,
+      "rank": 95,
       "needs_review": false
     },
     {
@@ -1688,9 +2155,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "TypeScript",
-      "stars": 5226,
+      "stars": 5463,
       "archived": false,
-      "pushed_at": "2026-11-13T10:36:13Z",
+      "pushed_at": "2026-11-28T23:23:33Z",
       "topics": [
         "chinese",
         "dataset",
@@ -1705,7 +2172,7 @@
         "vocabulary",
         "webgl"
       ],
-      "rank": 74,
+      "rank": 96,
       "needs_review": false
     },
     {
@@ -1719,9 +2186,9 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 3861,
+      "stars": 3983,
       "archived": false,
-      "pushed_at": "2026-11-12T14:50:09Z",
+      "pushed_at": "2026-11-28T15:19:37Z",
       "topics": [
         "a-stock",
         "ai-agent",
@@ -1742,7 +2209,7 @@
         "us-stocks",
         "workbuddy"
       ],
-      "rank": 75,
+      "rank": 97,
       "needs_review": false
     },
     {
@@ -1753,9 +2220,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "TypeScript",
-      "stars": 10455,
+      "stars": 10806,
       "archived": false,
-      "pushed_at": "2026-11-23T09:01:29Z",
+      "pushed_at": "2026-11-30T02:53:44Z",
       "topics": [
         "agent",
         "ai-agent",
@@ -1771,7 +2238,7 @@
         "typescript",
         "windows"
       ],
-      "rank": 76,
+      "rank": 98,
       "needs_review": false
     },
     {
@@ -1784,9 +2251,9 @@
         "MCP"
       ],
       "language": "Python",
-      "stars": 35446,
+      "stars": 36324,
       "archived": false,
-      "pushed_at": "2026-11-18T10:27:07Z",
+      "pushed_at": "2026-11-29T10:00:39Z",
       "topics": [
         "3d-modeling",
         "ai",
@@ -1800,7 +2267,7 @@
         "model-context-protocol",
         "python"
       ],
-      "rank": 77,
+      "rank": 99,
       "needs_review": false
     },
     {
@@ -1813,11 +2280,11 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 88,
+      "stars": 98,
       "archived": false,
       "pushed_at": "2026-11-16T03:14:25Z",
       "topics": [],
-      "rank": 78,
+      "rank": 100,
       "needs_review": false
     },
     {
@@ -1828,7 +2295,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": null,
-      "stars": 1063,
+      "stars": 1064,
       "archived": false,
       "pushed_at": "2026-08-26T12:21:54Z",
       "topics": [
@@ -1853,7 +2320,7 @@
         "terminal",
         "xcode"
       ],
-      "rank": 79,
+      "rank": 101,
       "needs_review": false
     },
     {
@@ -1880,7 +2347,7 @@
         "simplified-chinese",
         "zh-cn"
       ],
-      "rank": 80,
+      "rank": 102,
       "needs_review": false
     },
     {
@@ -1891,31 +2358,31 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Kotlin",
-      "stars": 14124,
+      "stars": 14328,
       "archived": false,
-      "pushed_at": "2026-11-23T07:52:03Z",
+      "pushed_at": "2026-11-27T10:27:45Z",
       "topics": [],
-      "rank": 81,
+      "rank": 103,
       "needs_review": false
     },
     {
-      "name": "Fei2411/DS-Bot",
-      "url": "https://github.com/Fei2411/DS-Bot",
+      "name": "Fei-Craft/DS-Bot",
+      "url": "https://github.com/Fei-Craft/DS-Bot",
       "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
       "description_source": "GitHub 简介",
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "JavaScript",
-      "stars": 8736,
+      "stars": 9321,
       "archived": false,
-      "pushed_at": "2026-11-23T08:50:03Z",
+      "pushed_at": "2026-11-30T02:52:08Z",
       "topics": [
         "bot",
         "deepseek-harness",
         "dsh-plugin",
         "multi-agent"
       ],
-      "rank": 82,
+      "rank": 104,
       "needs_review": false
     },
     {
@@ -1929,9 +2396,9 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 24099,
+      "stars": 24956,
       "archived": false,
-      "pushed_at": "2026-11-23T04:26:55Z",
+      "pushed_at": "2026-11-29T18:35:29Z",
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -1944,7 +2411,7 @@
         "skills",
         "skills-sh"
       ],
-      "rank": 83,
+      "rank": 105,
       "needs_review": false
     },
     {
@@ -1955,9 +2422,9 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Python",
-      "stars": 15255,
+      "stars": 15487,
       "archived": false,
-      "pushed_at": "2026-11-23T08:47:01Z",
+      "pushed_at": "2026-11-30T02:41:12Z",
       "topics": [
         "local-first",
         "media-library",
@@ -1967,7 +2434,7 @@
         "self-hosted",
         "video-player"
       ],
-      "rank": 84,
+      "rank": 106,
       "needs_review": false
     },
     {
@@ -1978,14 +2445,14 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Python",
-      "stars": 5086,
+      "stars": 5191,
       "archived": false,
       "pushed_at": "2026-11-23T01:05:37Z",
       "topics": [
         "acfun",
         "bilibili"
       ],
-      "rank": 85,
+      "rank": 107,
       "needs_review": false
     },
     {
@@ -1998,9 +2465,9 @@
         "Claude"
       ],
       "language": "HTML",
-      "stars": 505,
+      "stars": 513,
       "archived": false,
-      "pushed_at": "2026-11-23T08:43:35Z",
+      "pushed_at": "2026-11-28T02:31:15Z",
       "topics": [
         "ai-agents",
         "awesome",
@@ -2013,7 +2480,7 @@
         "prompts",
         "xai"
       ],
-      "rank": 86,
+      "rank": 108,
       "needs_review": false
     },
     {
@@ -2024,9 +2491,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": null,
-      "stars": 54,
+      "stars": 56,
       "archived": false,
-      "pushed_at": "2026-11-22T20:17:52Z",
+      "pushed_at": "2026-11-29T20:16:06Z",
       "topics": [
         "ai",
         "api",
@@ -2039,7 +2506,7 @@
         "llm",
         "llm-api"
       ],
-      "rank": 87,
+      "rank": 109,
       "needs_review": false
     },
     {
@@ -2053,9 +2520,9 @@
         "Windows"
       ],
       "language": "Python",
-      "stars": 2624,
+      "stars": 2773,
       "archived": false,
-      "pushed_at": "2026-11-23T07:11:32Z",
+      "pushed_at": "2026-11-25T15:25:10Z",
       "topics": [
         "auto-checkin",
         "automation",
@@ -2063,7 +2530,7 @@
         "sign-in",
         "workbuddy"
       ],
-      "rank": 88,
+      "rank": 110,
       "needs_review": false
     },
     {
@@ -2074,7 +2541,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Rust",
-      "stars": 1952,
+      "stars": 1994,
       "archived": false,
       "pushed_at": "2026-10-12T15:57:55Z",
       "topics": [
@@ -2084,39 +2551,7 @@
         "tauri",
         "workbuddy"
       ],
-      "rank": 89,
-      "needs_review": false
-    },
-    {
-      "name": "HeyChengC/wallstreet-explainer",
-      "url": "https://github.com/HeyChengC/wallstreet-explainer",
-      "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
-      "description_source": "GitHub 简介",
-      "category": "视频、动画与短剧",
-      "tags": [
-        "Skill"
-      ],
-      "language": "JavaScript",
-      "stars": 983,
-      "archived": false,
-      "pushed_at": "2026-11-20T12:35:00Z",
-      "topics": [
-        "agent-skills",
-        "ai-video",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "douyin",
-        "explainer-video",
-        "finance",
-        "motion-graphics",
-        "short-video",
-        "skill",
-        "text-to-video",
-        "video-editing",
-        "video-generation"
-      ],
-      "rank": 90,
+      "rank": 111,
       "needs_review": false
     },
     {
@@ -2127,9 +2562,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "JavaScript",
-      "stars": 84475,
+      "stars": 90736,
       "archived": false,
-      "pushed_at": "2026-11-23T04:36:38Z",
+      "pushed_at": "2026-11-29T15:37:26Z",
       "topics": [
         "ai-agents",
         "deepseek",
@@ -2142,24 +2577,35 @@
         "model-provider",
         "openai-compatible"
       ],
-      "rank": 91,
+      "rank": 112,
       "needs_review": false
     },
     {
       "name": "lixiaoxiao9888-create/manju-laoli-skill",
       "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
-      "description": "漫剧老李 AIGC 创作全流程 Skill · V7.4.26 多技能套装版（Short-Drama Director Suite）：1 总控 + 12 子技能 · 四层纵深——赛道分流 / 素材采风 / 剧本 / 资产 / 分镜 / 三大打戏引擎 / 投喂 / 质检全链路。六道前置锁 + I 画风锁 · 50 份规则库 · 机检 C1~C33 | H1~H12 + 六道投喂闸门 + P4.5 故事板机检（P450~P458）· 素材形态 M0/M1/M2（本包不持有图）· 产出可直接投喂 Seedance 2.5 / 2.0 / MiniMax H3 的七段式提示词组。测试版，二次修改整合开源内容。",
+      "description": "🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。",
       "description_source": "GitHub 简介",
       "category": "视频、动画与短剧",
       "tags": [
         "Skill"
       ],
       "language": "Python",
-      "stars": 2742,
+      "stars": 3411,
       "archived": false,
-      "pushed_at": "2026-11-19T01:44:09Z",
-      "topics": [],
-      "rank": 92,
+      "pushed_at": "2026-11-26T12:41:43Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-video",
+        "llm",
+        "openclaw",
+        "prompt-engineering",
+        "screenplay",
+        "seedance",
+        "short-drama",
+        "storyboard"
+      ],
+      "rank": 113,
       "needs_review": false
     },
     {
@@ -2172,7 +2618,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 741,
+      "stars": 788,
       "archived": false,
       "pushed_at": "2026-11-06T02:24:39Z",
       "topics": [
@@ -2197,7 +2643,7 @@
         "veo",
         "windsurf"
       ],
-      "rank": 93,
+      "rank": 114,
       "needs_review": false
     },
     {
@@ -2211,11 +2657,11 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 23599,
+      "stars": 24031,
       "archived": false,
       "pushed_at": "2026-09-23T02:24:28Z",
       "topics": [],
-      "rank": 94,
+      "rank": 115,
       "needs_review": false
     },
     {
@@ -2229,7 +2675,7 @@
         "Claude"
       ],
       "language": null,
-      "stars": 16254,
+      "stars": 16818,
       "archived": false,
       "pushed_at": "2026-10-13T14:46:44Z",
       "topics": [
@@ -2243,7 +2689,7 @@
         "prompts",
         "threejs"
       ],
-      "rank": 95,
+      "rank": 116,
       "needs_review": false
     },
     {
@@ -2254,9 +2700,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 627,
+      "stars": 663,
       "archived": false,
-      "pushed_at": "2026-11-22T00:28:38Z",
+      "pushed_at": "2026-11-24T02:55:14Z",
       "topics": [
         "chinese",
         "ffmpeg",
@@ -2264,7 +2710,7 @@
         "react",
         "video"
       ],
-      "rank": 96,
+      "rank": 117,
       "needs_review": false
     },
     {
@@ -2290,7 +2736,7 @@
         "use-cases",
         "video-generation"
       ],
-      "rank": 97,
+      "rank": 118,
       "needs_review": false
     },
     {
@@ -2303,11 +2749,11 @@
         "Skill"
       ],
       "language": "Shell",
-      "stars": 330859,
+      "stars": 335662,
       "archived": false,
-      "pushed_at": "2026-11-19T13:35:13Z",
+      "pushed_at": "2026-11-29T14:40:08Z",
       "topics": [],
-      "rank": 98,
+      "rank": 119,
       "needs_review": false
     },
     {
@@ -2318,11 +2764,11 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "Python",
-      "stars": 423,
+      "stars": 427,
       "archived": false,
-      "pushed_at": "2026-11-20T08:04:19Z",
+      "pushed_at": "2026-11-30T02:00:37Z",
       "topics": [],
-      "rank": 99,
+      "rank": 120,
       "needs_review": false
     },
     {
@@ -2335,7 +2781,7 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 28782,
+      "stars": 29778,
       "archived": false,
       "pushed_at": "2026-10-18T20:20:24Z",
       "topics": [
@@ -2344,7 +2790,7 @@
         "svg",
         "vizualization"
       ],
-      "rank": 100,
+      "rank": 121,
       "needs_review": false
     },
     {
@@ -2355,7 +2801,7 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "Go",
-      "stars": 6448,
+      "stars": 6469,
       "archived": false,
       "pushed_at": "2026-11-06T20:12:42Z",
       "topics": [
@@ -2365,7 +2811,7 @@
         "wakeonlan",
         "wol"
       ],
-      "rank": 101,
+      "rank": 122,
       "needs_review": false
     },
     {
@@ -2376,11 +2822,11 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": null,
-      "stars": 4441,
+      "stars": 4454,
       "archived": false,
       "pushed_at": "2026-07-22T05:54:45Z",
       "topics": [],
-      "rank": 102,
+      "rank": 123,
       "needs_review": false
     },
     {
@@ -2393,11 +2839,25 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 3397,
+      "stars": 3474,
       "archived": false,
-      "pushed_at": "2026-11-18T18:32:20Z",
-      "topics": [],
-      "rank": 103,
+      "pushed_at": "2026-11-24T08:11:20Z",
+      "topics": [
+        "appkit",
+        "clipboard-manager",
+        "macos",
+        "macos-app",
+        "menu-bar-app",
+        "native-app",
+        "offline",
+        "productivity",
+        "screen-recording",
+        "screenshot-tool",
+        "screenshots",
+        "swift",
+        "swiftui"
+      ],
+      "rank": 124,
       "needs_review": false
     },
     {
@@ -2410,9 +2870,9 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 20048,
+      "stars": 22880,
       "archived": false,
-      "pushed_at": "2026-11-23T04:53:40Z",
+      "pushed_at": "2026-11-26T09:48:06Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2435,7 +2895,7 @@
         "video-production",
         "webgl"
       ],
-      "rank": 104,
+      "rank": 125,
       "needs_review": false
     },
     {
@@ -2448,9 +2908,9 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 7501,
+      "stars": 7946,
       "archived": false,
-      "pushed_at": "2026-11-18T06:14:27Z",
+      "pushed_at": "2026-11-28T07:11:19Z",
       "topics": [
         "agent-skills",
         "animation",
@@ -2465,7 +2925,7 @@
         "skills",
         "video"
       ],
-      "rank": 105,
+      "rank": 126,
       "needs_review": false
     },
     {
@@ -2476,11 +2936,11 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "Go",
-      "stars": 1289,
+      "stars": 1290,
       "archived": true,
       "pushed_at": "2026-10-09T01:46:24Z",
       "topics": [],
-      "rank": 106,
+      "rank": 127,
       "needs_review": false
     },
     {
@@ -2491,11 +2951,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Rust",
-      "stars": 5950,
+      "stars": 6110,
       "archived": false,
-      "pushed_at": "2026-11-23T06:27:58Z",
+      "pushed_at": "2026-11-30T01:54:22Z",
       "topics": [],
-      "rank": 107,
+      "rank": 128,
       "needs_review": false
     },
     {
@@ -2506,7 +2966,7 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "Python",
-      "stars": 2889,
+      "stars": 2924,
       "archived": false,
       "pushed_at": "2026-07-20T17:07:42Z",
       "topics": [
@@ -2516,7 +2976,7 @@
         "video",
         "world-model"
       ],
-      "rank": 108,
+      "rank": 129,
       "needs_review": false
     },
     {
@@ -2531,9 +2991,9 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 3901,
+      "stars": 4100,
       "archived": false,
-      "pushed_at": "2026-11-23T04:26:56Z",
+      "pushed_at": "2026-11-29T19:19:21Z",
       "topics": [
         "agent-skills",
         "ai-design",
@@ -2549,7 +3009,7 @@
         "ui-design",
         "ux-design"
       ],
-      "rank": 109,
+      "rank": 130,
       "needs_review": false
     },
     {
@@ -2583,13 +3043,13 @@
         "whisper",
         "whisper-cpp"
       ],
-      "rank": 110,
+      "rank": 131,
       "needs_review": false
     },
     {
       "name": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
-      "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "description_source": "GitHub 简介",
       "category": "AI 编程与模型工具",
       "tags": [
@@ -2597,18 +3057,27 @@
         "Claude"
       ],
       "language": "Go",
-      "stars": 40261,
+      "stars": 43309,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:52Z",
+      "pushed_at": "2026-11-30T02:53:20Z",
       "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
         "claude-code",
         "codex",
         "deepseek",
         "gemini-cli",
+        "github-copilot",
+        "glm",
+        "kimi",
+        "linux",
         "llm",
-        "macos"
+        "llm-gateway",
+        "macos",
+        "windows"
       ],
-      "rank": 111,
+      "rank": 132,
       "needs_review": false
     },
     {
@@ -2621,9 +3090,9 @@
         "macOS"
       ],
       "language": "TypeScript",
-      "stars": 44,
+      "stars": 54,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:55Z",
+      "pushed_at": "2026-11-29T21:21:17Z",
       "topics": [
         "ad-blocker",
         "ai-browser",
@@ -2646,7 +3115,7 @@
         "vertical-tabs",
         "zen-alternative"
       ],
-      "rank": 112,
+      "rank": 133,
       "needs_review": false
     },
     {
@@ -2659,9 +3128,9 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 2629,
+      "stars": 2696,
       "archived": false,
-      "pushed_at": "2026-11-22T08:24:17Z",
+      "pushed_at": "2026-11-30T01:01:30Z",
       "topics": [
         "agent-skill",
         "ai-video",
@@ -2684,7 +3153,7 @@
         "text-to-video",
         "video-generation"
       ],
-      "rank": 113,
+      "rank": 134,
       "needs_review": false
     },
     {
@@ -2695,9 +3164,9 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "TypeScript",
-      "stars": 11263,
+      "stars": 11581,
       "archived": false,
-      "pushed_at": "2026-11-23T01:16:20Z",
+      "pushed_at": "2026-11-29T12:06:11Z",
       "topics": [
         "ai",
         "chinese",
@@ -2712,7 +3181,7 @@
         "self-hosted",
         "typescript"
       ],
-      "rank": 114,
+      "rank": 135,
       "needs_review": false
     },
     {
@@ -2728,7 +3197,7 @@
         "Claude"
       ],
       "language": "Swift",
-      "stars": 2120,
+      "stars": 2122,
       "archived": false,
       "pushed_at": "2026-08-23T19:53:58Z",
       "topics": [
@@ -2738,7 +3207,7 @@
         "skills",
         "swiftui"
       ],
-      "rank": 115,
+      "rank": 136,
       "needs_review": false
     },
     {
@@ -2752,9 +3221,9 @@
         "Windows"
       ],
       "language": "TypeScript",
-      "stars": 2289,
+      "stars": 2400,
       "archived": false,
-      "pushed_at": "2026-11-22T10:47:20Z",
+      "pushed_at": "2026-11-27T01:52:08Z",
       "topics": [
         "ai-music",
         "audio",
@@ -2773,7 +3242,7 @@
         "voice-cloning-app",
         "windows"
       ],
-      "rank": 116,
+      "rank": 137,
       "needs_review": false
     },
     {
@@ -2786,9 +3255,9 @@
         "Codex"
       ],
       "language": "Rust",
-      "stars": 2519,
+      "stars": 2540,
       "archived": false,
-      "pushed_at": "2026-11-23T08:39:40Z",
+      "pushed_at": "2026-11-30T02:12:42Z",
       "topics": [
         "agent",
         "chatgpt",
@@ -2803,7 +3272,7 @@
         "rust",
         "self-hosted"
       ],
-      "rank": 117,
+      "rank": 138,
       "needs_review": false
     },
     {
@@ -2814,9 +3283,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2612,
+      "stars": 2710,
       "archived": false,
-      "pushed_at": "2026-11-23T06:58:47Z",
+      "pushed_at": "2026-11-30T01:55:35Z",
       "topics": [
         "ai-image-generation",
         "ai-video",
@@ -2827,7 +3296,7 @@
         "infinite-canvas",
         "local-first"
       ],
-      "rank": 118,
+      "rank": 139,
       "needs_review": false
     },
     {
@@ -2838,9 +3307,9 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Rust",
-      "stars": 4491,
+      "stars": 4596,
       "archived": false,
-      "pushed_at": "2026-11-23T05:33:49Z",
+      "pushed_at": "2026-11-30T02:48:45Z",
       "topics": [
         "desktop-app",
         "digital-asset-manager",
@@ -2862,7 +3331,7 @@
         "vue",
         "windows-app"
       ],
-      "rank": 119,
+      "rank": 140,
       "needs_review": false
     },
     {
@@ -2873,9 +3342,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 116762,
+      "stars": 120400,
       "archived": false,
-      "pushed_at": "2026-11-23T08:58:59Z",
+      "pushed_at": "2026-11-30T02:51:58Z",
       "topics": [
         "ai",
         "audiobook",
@@ -2897,7 +3366,7 @@
         "voicestudio",
         "workflow"
       ],
-      "rank": 120,
+      "rank": 141,
       "needs_review": false
     },
     {
@@ -2911,9 +3380,9 @@
         "Windows"
       ],
       "language": "Rust",
-      "stars": 6084,
+      "stars": 6367,
       "archived": false,
-      "pushed_at": "2026-11-21T10:20:02Z",
+      "pushed_at": "2026-11-27T06:12:48Z",
       "topics": [
         "app-uninstaller",
         "cache-cleaner",
@@ -2936,7 +3405,7 @@
         "uninstaller",
         "windows"
       ],
-      "rank": 121,
+      "rank": 142,
       "needs_review": false
     },
     {
@@ -2949,7 +3418,7 @@
         "Obsidian"
       ],
       "language": "JavaScript",
-      "stars": 154,
+      "stars": 155,
       "archived": false,
       "pushed_at": "2026-09-24T10:34:39Z",
       "topics": [
@@ -2958,7 +3427,7 @@
         "life-os",
         "obsidian"
       ],
-      "rank": 122,
+      "rank": 143,
       "needs_review": false
     },
     {
@@ -2971,7 +3440,7 @@
         "Obsidian"
       ],
       "language": "JavaScript",
-      "stars": 1056,
+      "stars": 1068,
       "archived": false,
       "pushed_at": "2026-09-13T23:18:38Z",
       "topics": [
@@ -2983,45 +3452,43 @@
         "pkm",
         "template"
       ],
-      "rank": 123,
+      "rank": 144,
       "needs_review": false
     },
     {
-      "name": "Anil-matcha/awesome-muse-connectors",
-      "url": "https://github.com/Anil-matcha/awesome-muse-connectors",
-      "description": "A source-backed catalog of Meta Muse integrations and community connector skills, with capability, authentication, and permission notes.",
+      "name": "Anil-matcha/Uncensored-AI-API",
+      "url": "https://github.com/Anil-matcha/Uncensored-AI-API",
+      "description": "Uncensored AI API guide for Muapi's abliterated LLMs: 21 endpoints, examples, model notes, pricing and integrations.",
       "description_source": "GitHub 简介",
-      "category": "Agent 框架与通用 Skills",
-      "tags": [
-        "Skill"
-      ],
-      "language": "Python",
-      "stars": 1486,
+      "category": "AI 编程与模型工具",
+      "tags": [],
+      "language": null,
+      "stars": 1492,
       "archived": false,
-      "pushed_at": "2026-11-04T19:54:08Z",
+      "pushed_at": "2026-11-25T06:15:26Z",
       "topics": [
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "ai-tools",
-        "api",
-        "api-integration",
-        "automation",
-        "awesome",
-        "awesome-list",
-        "connector-catalog",
-        "connectors",
-        "developer-tools",
-        "integrations",
-        "llm",
-        "meta-ai",
-        "muse",
-        "muse-connectors",
-        "open-source",
-        "personal-ai",
-        "skills"
+        "abliterated-models",
+        "ai-gateway",
+        "anthropic-compatible",
+        "claude-api",
+        "claude-code",
+        "deepseek-api",
+        "gemini-api",
+        "glm-api",
+        "gpt-api",
+        "grok-api",
+        "kimi-api",
+        "no-refusal-ai",
+        "openai-compatible",
+        "uncensored",
+        "uncensored-ai",
+        "uncensored-ai-api",
+        "uncensored-ai-model",
+        "uncensored-llm",
+        "uncensored-model",
+        "unfiltered-ai"
       ],
-      "rank": 124,
+      "rank": 145,
       "needs_review": false
     },
     {
@@ -3032,9 +3499,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Rust",
-      "stars": 957,
+      "stars": 1024,
       "archived": false,
-      "pushed_at": "2026-11-22T16:10:39Z",
+      "pushed_at": "2026-11-30T01:22:53Z",
       "topics": [
         "android",
         "audio-capture",
@@ -3056,7 +3523,7 @@
         "ubuntu",
         "windows"
       ],
-      "rank": 125,
+      "rank": 146,
       "needs_review": false
     },
     {
@@ -3069,11 +3536,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 1952,
+      "stars": 2001,
       "archived": false,
       "pushed_at": "2026-08-26T08:49:06Z",
       "topics": [],
-      "rank": 126,
+      "rank": 147,
       "needs_review": false
     },
     {
@@ -3089,7 +3556,7 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 1345,
+      "stars": 1356,
       "archived": false,
       "pushed_at": "2026-10-14T09:48:00Z",
       "topics": [
@@ -3112,22 +3579,29 @@
         "xiaohongshu",
         "youtube"
       ],
-      "rank": 127,
+      "rank": 148,
       "needs_review": false
     },
     {
       "name": "cyberxiaowan/cyber-xiaowan",
       "url": "https://github.com/cyberxiaowan/cyber-xiaowan",
-      "description": "赛博小晚已出生，请文明观猴 👾",
+      "description": "Personal Agent 的轻量化外挂大脑：帮你理顺工作、写作、商业与生活决策（3.0 正式版）",
       "description_source": "GitHub 简介",
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "JavaScript",
-      "stars": 310,
+      "stars": 395,
       "archived": false,
-      "pushed_at": "2026-11-06T04:11:04Z",
-      "topics": [],
-      "rank": 128,
+      "pushed_at": "2026-11-29T02:43:07Z",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "personal-agent",
+        "skill",
+        "writing"
+      ],
+      "rank": 149,
       "needs_review": false
     },
     {
@@ -3140,11 +3614,11 @@
         "Skill"
       ],
       "language": "TypeScript",
-      "stars": 750,
+      "stars": 772,
       "archived": false,
       "pushed_at": "2026-09-22T03:27:27Z",
       "topics": [],
-      "rank": 129,
+      "rank": 150,
       "needs_review": false
     },
     {
@@ -3157,11 +3631,11 @@
         "Skill"
       ],
       "language": null,
-      "stars": 273,
+      "stars": 275,
       "archived": false,
       "pushed_at": "2026-09-19T11:42:43Z",
       "topics": [],
-      "rank": 130,
+      "rank": 151,
       "needs_review": false
     },
     {
@@ -3176,7 +3650,7 @@
       "archived": false,
       "pushed_at": "2026-09-17T15:32:51Z",
       "topics": [],
-      "rank": 131,
+      "rank": 152,
       "needs_review": false
     },
     {
@@ -3193,9 +3667,9 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 12797,
+      "stars": 13145,
       "archived": false,
-      "pushed_at": "2026-11-22T13:01:10Z",
+      "pushed_at": "2026-11-27T06:20:02Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -3218,7 +3692,7 @@
         "spreadsheet",
         "xlsx"
       ],
-      "rank": 132,
+      "rank": 153,
       "needs_review": false
     },
     {
@@ -3229,11 +3703,11 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "HTML",
-      "stars": 77187,
+      "stars": 78003,
       "archived": false,
-      "pushed_at": "2026-11-16T09:46:16Z",
+      "pushed_at": "2026-11-29T07:18:30Z",
       "topics": [],
-      "rank": 133,
+      "rank": 154,
       "needs_review": false
     },
     {
@@ -3247,7 +3721,7 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 1297,
+      "stars": 1375,
       "archived": false,
       "pushed_at": "2026-11-01T10:58:03Z",
       "topics": [
@@ -3257,7 +3731,7 @@
         "cloudflare-workers",
         "self-hosted"
       ],
-      "rank": 134,
+      "rank": 155,
       "needs_review": false
     },
     {
@@ -3268,11 +3742,11 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Python",
-      "stars": 634,
+      "stars": 658,
       "archived": false,
-      "pushed_at": "2026-11-23T01:56:31Z",
+      "pushed_at": "2026-11-30T01:34:14Z",
       "topics": [],
-      "rank": 135,
+      "rank": 156,
       "needs_review": false
     },
     {
@@ -3285,9 +3759,9 @@
       "language": "Swift",
       "stars": 200,
       "archived": false,
-      "pushed_at": "2026-11-11T12:31:15Z",
+      "pushed_at": "2026-11-25T09:09:35Z",
       "topics": [],
-      "rank": 136,
+      "rank": 157,
       "needs_review": false
     },
     {
@@ -3298,9 +3772,9 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Rust",
-      "stars": 95,
+      "stars": 107,
       "archived": false,
-      "pushed_at": "2026-11-22T11:52:22Z",
+      "pushed_at": "2026-11-29T17:30:12Z",
       "topics": [
         "apps",
         "awesome",
@@ -3317,7 +3791,7 @@
         "windows-app",
         "windows-desktop"
       ],
-      "rank": 137,
+      "rank": 158,
       "needs_review": false
     },
     {
@@ -3328,9 +3802,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 31167,
+      "stars": 31890,
       "archived": false,
-      "pushed_at": "2026-11-23T03:45:12Z",
+      "pushed_at": "2026-11-25T09:43:23Z",
       "topics": [
         "agentic-ai",
         "ai",
@@ -3353,7 +3827,7 @@
         "video-editing",
         "video-generation"
       ],
-      "rank": 138,
+      "rank": 159,
       "needs_review": false
     },
     {
@@ -3366,11 +3840,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 8643,
+      "stars": 9382,
       "archived": false,
       "pushed_at": "2026-11-11T10:56:20Z",
       "topics": [],
-      "rank": 139,
+      "rank": 160,
       "needs_review": false
     },
     {
@@ -3387,7 +3861,7 @@
       "archived": false,
       "pushed_at": "2026-07-06T03:22:54Z",
       "topics": [],
-      "rank": 140,
+      "rank": 161,
       "needs_review": false
     },
     {
@@ -3398,11 +3872,11 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "Python",
-      "stars": 43,
+      "stars": 44,
       "archived": false,
       "pushed_at": "2026-11-02T09:40:18Z",
       "topics": [],
-      "rank": 141,
+      "rank": 162,
       "needs_review": false
     },
     {
@@ -3413,11 +3887,15 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "JavaScript",
-      "stars": 150,
+      "stars": 155,
       "archived": false,
-      "pushed_at": "2026-11-22T23:30:14Z",
-      "topics": [],
-      "rank": 142,
+      "pushed_at": "2026-11-29T22:52:06Z",
+      "topics": [
+        "jellyfin",
+        "jellyfin-plugin",
+        "theme"
+      ],
+      "rank": 163,
       "needs_review": false
     },
     {
@@ -3430,11 +3908,11 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 265,
+      "stars": 268,
       "archived": false,
       "pushed_at": "2026-10-30T20:19:44Z",
       "topics": [],
-      "rank": 143,
+      "rank": 164,
       "needs_review": false
     },
     {
@@ -3447,7 +3925,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 13246,
+      "stars": 13438,
       "archived": false,
       "pushed_at": "2026-10-02T03:17:52Z",
       "topics": [
@@ -3460,7 +3938,7 @@
         "skill-generator",
         "templates"
       ],
-      "rank": 144,
+      "rank": 165,
       "needs_review": false
     },
     {
@@ -3477,7 +3955,7 @@
       "archived": false,
       "pushed_at": "2026-11-15T14:50:34Z",
       "topics": [],
-      "rank": 145,
+      "rank": 166,
       "needs_review": false
     },
     {
@@ -3488,9 +3966,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Rust",
-      "stars": 25457,
+      "stars": 25786,
       "archived": false,
-      "pushed_at": "2026-11-23T08:48:08Z",
+      "pushed_at": "2026-11-30T01:27:27Z",
       "topics": [
         "app",
         "cap",
@@ -3513,7 +3991,7 @@
         "typescript",
         "vite"
       ],
-      "rank": 146,
+      "rank": 167,
       "needs_review": false
     },
     {
@@ -3524,7 +4002,7 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 13685,
+      "stars": 13802,
       "archived": false,
       "pushed_at": "2026-11-01T05:46:34Z",
       "topics": [
@@ -3540,7 +4018,7 @@
         "style-transfers",
         "voice-cloning"
       ],
-      "rank": 147,
+      "rank": 168,
       "needs_review": false
     },
     {
@@ -3551,11 +4029,11 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "Python",
-      "stars": 12658,
+      "stars": 12719,
       "archived": false,
-      "pushed_at": "2026-11-23T07:12:09Z",
+      "pushed_at": "2026-11-29T23:24:39Z",
       "topics": [],
-      "rank": 148,
+      "rank": 169,
       "needs_review": false
     },
     {
@@ -3569,11 +4047,11 @@
         "Codex"
       ],
       "language": null,
-      "stars": 179,
+      "stars": 184,
       "archived": false,
       "pushed_at": "2026-08-23T11:40:50Z",
       "topics": [],
-      "rank": 149,
+      "rank": 170,
       "needs_review": false
     },
     {
@@ -3584,11 +4062,11 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "JavaScript",
-      "stars": 2342,
+      "stars": 2374,
       "archived": false,
       "pushed_at": "2026-08-18T13:33:29Z",
       "topics": [],
-      "rank": 150,
+      "rank": 171,
       "needs_review": false
     },
     {
@@ -3601,9 +4079,9 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 1930,
+      "stars": 1944,
       "archived": false,
-      "pushed_at": "2026-11-23T05:09:15Z",
+      "pushed_at": "2026-11-29T15:18:30Z",
       "topics": [
         "agent-skills",
         "ai-tools",
@@ -3613,7 +4091,7 @@
         "opc",
         "seo"
       ],
-      "rank": 151,
+      "rank": 172,
       "needs_review": false
     },
     {
@@ -3630,7 +4108,7 @@
       "archived": false,
       "pushed_at": "2026-09-10T07:29:01Z",
       "topics": [],
-      "rank": 152,
+      "rank": 173,
       "needs_review": false
     },
     {
@@ -3643,7 +4121,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 2895,
+      "stars": 3016,
       "archived": false,
       "pushed_at": "2026-11-06T02:57:59Z",
       "topics": [
@@ -3653,7 +4131,7 @@
         "subtitles",
         "video-processing"
       ],
-      "rank": 153,
+      "rank": 174,
       "needs_review": false
     },
     {
@@ -3667,9 +4145,9 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 72469,
+      "stars": 73693,
       "archived": false,
-      "pushed_at": "2026-11-20T23:41:22Z",
+      "pushed_at": "2026-11-29T01:44:55Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -3692,7 +4170,7 @@
         "system-prompt",
         "system-prompts"
       ],
-      "rank": 154,
+      "rank": 175,
       "needs_review": false
     },
     {
@@ -3705,9 +4183,9 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 4857,
+      "stars": 5008,
       "archived": false,
-      "pushed_at": "2026-11-17T12:23:00Z",
+      "pushed_at": "2026-11-29T10:28:30Z",
       "topics": [
         "agent",
         "agent-skill",
@@ -3719,7 +4197,7 @@
         "social-media",
         "social-media-management"
       ],
-      "rank": 155,
+      "rank": 176,
       "needs_review": false
     },
     {
@@ -3730,9 +4208,9 @@
       "category": "办公、文档与演示",
       "tags": [],
       "language": "TypeScript",
-      "stars": 49603,
+      "stars": 49678,
       "archived": false,
-      "pushed_at": "2026-11-05T06:29:21Z",
+      "pushed_at": "2026-11-29T09:41:30Z",
       "topics": [
         "markdown",
         "presentation",
@@ -3741,7 +4219,7 @@
         "vue",
         "vueuse"
       ],
-      "rank": 156,
+      "rank": 177,
       "needs_review": false
     },
     {
@@ -3758,7 +4236,7 @@
       "archived": false,
       "pushed_at": "2026-11-22T08:32:06Z",
       "topics": [],
-      "rank": 157,
+      "rank": 178,
       "needs_review": false
     },
     {
@@ -3771,9 +4249,9 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 6939,
+      "stars": 7000,
       "archived": false,
-      "pushed_at": "2026-11-21T14:58:08Z",
+      "pushed_at": "2026-11-29T07:44:31Z",
       "topics": [
         "asset-management",
         "cloud-native",
@@ -3790,7 +4268,7 @@
         "serverless",
         "uploader"
       ],
-      "rank": 158,
+      "rank": 179,
       "needs_review": false
     },
     {
@@ -3803,11 +4281,11 @@
         "Obsidian"
       ],
       "language": "Python",
-      "stars": 82,
+      "stars": 83,
       "archived": false,
       "pushed_at": "2026-08-22T07:48:19Z",
       "topics": [],
-      "rank": 159,
+      "rank": 180,
       "needs_review": false
     },
     {
@@ -3824,7 +4302,7 @@
       "archived": false,
       "pushed_at": "2026-04-22T07:01:12Z",
       "topics": [],
-      "rank": 160,
+      "rank": 181,
       "needs_review": false
     },
     {
@@ -3837,11 +4315,11 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 490,
+      "stars": 494,
       "archived": false,
-      "pushed_at": "2026-11-22T11:35:56Z",
+      "pushed_at": "2026-11-28T04:06:19Z",
       "topics": [],
-      "rank": 161,
+      "rank": 182,
       "needs_review": false
     },
     {
@@ -3852,11 +4330,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": null,
-      "stars": 145,
+      "stars": 146,
       "archived": false,
       "pushed_at": "2026-09-07T05:21:29Z",
       "topics": [],
-      "rank": 162,
+      "rank": 183,
       "needs_review": false
     },
     {
@@ -3867,7 +4345,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 275,
+      "stars": 274,
       "archived": false,
       "pushed_at": "2026-09-05T18:47:54Z",
       "topics": [
@@ -3883,7 +4361,7 @@
         "startpage",
         "theme"
       ],
-      "rank": 163,
+      "rank": 184,
       "needs_review": false
     },
     {
@@ -3894,7 +4372,7 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "Stylus",
-      "stars": 1186,
+      "stars": 1187,
       "archived": false,
       "pushed_at": "2026-11-20T14:20:20Z",
       "topics": [
@@ -3908,7 +4386,7 @@
         "simple",
         "solitude"
       ],
-      "rank": 164,
+      "rank": 185,
       "needs_review": false
     },
     {
@@ -3921,7 +4399,7 @@
         "公众号"
       ],
       "language": "JavaScript",
-      "stars": 263,
+      "stars": 267,
       "archived": false,
       "pushed_at": "2026-09-03T04:22:02Z",
       "topics": [
@@ -3932,7 +4410,7 @@
         "wechat",
         "wechat-official-account"
       ],
-      "rank": 165,
+      "rank": 186,
       "needs_review": false
     },
     {
@@ -3943,11 +4421,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 704,
+      "stars": 738,
       "archived": false,
-      "pushed_at": "2026-11-03T04:21:37Z",
+      "pushed_at": "2026-11-25T10:00:39Z",
       "topics": [],
-      "rank": 166,
+      "rank": 187,
       "needs_review": false
     },
     {
@@ -3964,7 +4442,7 @@
       "archived": false,
       "pushed_at": "2026-09-04T23:56:56Z",
       "topics": [],
-      "rank": 167,
+      "rank": 188,
       "needs_review": false
     },
     {
@@ -3975,9 +4453,9 @@
       "category": "办公、文档与演示",
       "tags": [],
       "language": "JavaScript",
-      "stars": 3374,
+      "stars": 3402,
       "archived": false,
-      "pushed_at": "2026-11-23T06:34:17Z",
+      "pushed_at": "2026-11-29T10:41:19Z",
       "topics": [
         "ai",
         "ai-writing",
@@ -3997,7 +4475,7 @@
         "tender-document",
         "typescript"
       ],
-      "rank": 168,
+      "rank": 189,
       "needs_review": false
     },
     {
@@ -4008,13 +4486,13 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 23006,
+      "stars": 23187,
       "archived": false,
-      "pushed_at": "2026-11-20T17:02:53Z",
+      "pushed_at": "2026-11-29T07:32:20Z",
       "topics": [
         "whisper"
       ],
-      "rank": 169,
+      "rank": 190,
       "needs_review": false
     },
     {
@@ -4027,11 +4505,11 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 128,
+      "stars": 129,
       "archived": false,
       "pushed_at": "2026-08-31T00:46:07Z",
       "topics": [],
-      "rank": 170,
+      "rank": 191,
       "needs_review": false
     },
     {
@@ -4044,9 +4522,9 @@
         "自托管"
       ],
       "language": "MDX",
-      "stars": 178302,
+      "stars": 178884,
       "archived": false,
-      "pushed_at": "2026-11-23T06:57:48Z",
+      "pushed_at": "2026-11-29T03:12:54Z",
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -4067,7 +4545,7 @@
         "prompts-chat",
         "typescript"
       ],
-      "rank": 171,
+      "rank": 192,
       "needs_review": false
     },
     {
@@ -4080,7 +4558,7 @@
         "Skill"
       ],
       "language": "HTML",
-      "stars": 6973,
+      "stars": 7031,
       "archived": false,
       "pushed_at": "2026-11-12T08:29:24Z",
       "topics": [
@@ -4093,7 +4571,7 @@
         "moxt",
         "svg"
       ],
-      "rank": 172,
+      "rank": 193,
       "needs_review": false
     },
     {
@@ -4106,7 +4584,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 3715,
+      "stars": 3759,
       "archived": false,
       "pushed_at": "2026-09-02T18:49:42Z",
       "topics": [
@@ -4123,13 +4601,13 @@
         "risograph",
         "zine"
       ],
-      "rank": 173,
+      "rank": 194,
       "needs_review": false
     },
     {
       "name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "description_source": "GitHub 简介",
       "category": "视觉设计、图表与 3D",
       "tags": [
@@ -4138,15 +4616,16 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 98911,
+      "stars": 101492,
       "archived": false,
-      "pushed_at": "2026-11-23T05:21:17Z",
+      "pushed_at": "2026-11-29T15:41:55Z",
       "topics": [
         "agent-skills",
         "ai-agents",
         "architecture-diagram",
         "claude-code",
         "claude-skills",
+        "code-analysis",
         "codex",
         "coding-agents",
         "deepseek-harness",
@@ -4158,12 +4637,11 @@
         "llm",
         "mermaid",
         "opencode",
-        "sequence-diagram",
         "software-architecture",
         "system-design",
         "visualization"
       ],
-      "rank": 174,
+      "rank": 195,
       "needs_review": false
     },
     {
@@ -4176,7 +4654,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 3270,
+      "stars": 3363,
       "archived": false,
       "pushed_at": "2026-11-11T10:56:24Z",
       "topics": [
@@ -4186,7 +4664,7 @@
         "writing",
         "writing-dna"
       ],
-      "rank": 175,
+      "rank": 196,
       "needs_review": false
     },
     {
@@ -4203,7 +4681,7 @@
       "archived": false,
       "pushed_at": "2026-09-05T10:34:04Z",
       "topics": [],
-      "rank": 176,
+      "rank": 197,
       "needs_review": false
     },
     {
@@ -4216,9 +4694,9 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 119170,
+      "stars": 119851,
       "archived": false,
-      "pushed_at": "2026-11-23T06:37:18Z",
+      "pushed_at": "2026-11-30T02:51:02Z",
       "topics": [
         "app",
         "apple",
@@ -4241,7 +4719,7 @@
         "swift",
         "swiftui"
       ],
-      "rank": 177,
+      "rank": 198,
       "needs_review": false
     },
     {
@@ -4255,11 +4733,11 @@
         "Claude"
       ],
       "language": "PowerShell",
-      "stars": 45108,
+      "stars": 45456,
       "archived": false,
       "pushed_at": "2026-11-14T13:59:55Z",
       "topics": [],
-      "rank": 178,
+      "rank": 199,
       "needs_review": false
     },
     {
@@ -4273,9 +4751,9 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 1400,
+      "stars": 1436,
       "archived": false,
-      "pushed_at": "2026-11-23T07:42:13Z",
+      "pushed_at": "2026-11-29T20:33:38Z",
       "topics": [
         "ai-coding",
         "anthropic",
@@ -4288,7 +4766,7 @@
         "new-api",
         "openai"
       ],
-      "rank": 179,
+      "rank": 200,
       "needs_review": false
     },
     {
@@ -4299,11 +4777,11 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": null,
-      "stars": 113,
+      "stars": 112,
       "archived": false,
       "pushed_at": "2026-08-28T01:15:19Z",
       "topics": [],
-      "rank": 180,
+      "rank": 201,
       "needs_review": false
     },
     {
@@ -4314,9 +4792,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "TypeScript",
-      "stars": 39696,
+      "stars": 40174,
       "archived": false,
-      "pushed_at": "2026-11-23T08:26:17Z",
+      "pushed_at": "2026-11-30T02:45:41Z",
       "topics": [
         "ai-agent",
         "ai-coding-agent",
@@ -4334,7 +4812,7 @@
         "tui",
         "typescript"
       ],
-      "rank": 181,
+      "rank": 202,
       "needs_review": false
     },
     {
@@ -4345,9 +4823,9 @@
       "category": "办公、文档与演示",
       "tags": [],
       "language": "Python",
-      "stars": 79430,
+      "stars": 81233,
       "archived": false,
-      "pushed_at": "2026-11-20T08:41:50Z",
+      "pushed_at": "2026-11-28T02:53:01Z",
       "topics": [
         "ai-agent",
         "aippt",
@@ -4360,7 +4838,7 @@
         "slide",
         "slides"
       ],
-      "rank": 182,
+      "rank": 203,
       "needs_review": false
     },
     {
@@ -4371,11 +4849,11 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "TypeScript",
-      "stars": 8993,
+      "stars": 9009,
       "archived": false,
       "pushed_at": "2026-10-23T16:41:54Z",
       "topics": [],
-      "rank": 183,
+      "rank": 204,
       "needs_review": false
     },
     {
@@ -4386,9 +4864,9 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 6782,
+      "stars": 6801,
       "archived": false,
-      "pushed_at": "2026-11-21T11:35:02Z",
+      "pushed_at": "2026-11-29T14:32:07Z",
       "topics": [
         "cpp",
         "jupyter-notebook",
@@ -4402,7 +4880,7 @@
         "trading-platform",
         "trading-strategies"
       ],
-      "rank": 184,
+      "rank": 205,
       "needs_review": false
     },
     {
@@ -4416,9 +4894,9 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 88535,
+      "stars": 92786,
       "archived": false,
-      "pushed_at": "2026-11-23T08:54:11Z",
+      "pushed_at": "2026-11-30T02:52:34Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -4441,7 +4919,7 @@
         "video-editor",
         "video-generation"
       ],
-      "rank": 185,
+      "rank": 206,
       "needs_review": false
     },
     {
@@ -4452,9 +4930,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "Rust",
-      "stars": 39103,
+      "stars": 39140,
       "archived": false,
-      "pushed_at": "2026-11-18T13:40:27Z",
+      "pushed_at": "2026-11-29T00:24:38Z",
       "topics": [
         "code-editor",
         "developer-tools",
@@ -4462,7 +4940,7 @@
         "text-editor",
         "vim"
       ],
-      "rank": 186,
+      "rank": 207,
       "needs_review": false
     },
     {
@@ -4473,7 +4951,7 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 19244,
+      "stars": 19286,
       "archived": false,
       "pushed_at": "2026-10-16T11:32:48Z",
       "topics": [
@@ -4489,7 +4967,7 @@
         "trade",
         "trading"
       ],
-      "rank": 187,
+      "rank": 208,
       "needs_review": false
     },
     {
@@ -4500,7 +4978,7 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 15525,
+      "stars": 15958,
       "archived": false,
       "pushed_at": "2026-11-21T10:24:06Z",
       "topics": [
@@ -4524,7 +5002,7 @@
         "trading-bot",
         "trading-strategies"
       ],
-      "rank": 188,
+      "rank": 209,
       "needs_review": false
     },
     {
@@ -4535,9 +5013,9 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": null,
-      "stars": 6938,
+      "stars": 6951,
       "archived": false,
-      "pushed_at": "2026-11-23T06:00:05Z",
+      "pushed_at": "2026-11-29T06:00:03Z",
       "topics": [
         "alternatives",
         "awesome",
@@ -4550,7 +5028,7 @@
         "openalternative",
         "software-alternatives"
       ],
-      "rank": 189,
+      "rank": 210,
       "needs_review": false
     },
     {
@@ -4564,11 +5042,11 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 72752,
+      "stars": 74376,
       "archived": false,
-      "pushed_at": "2026-11-22T07:05:13Z",
+      "pushed_at": "2026-11-27T19:39:20Z",
       "topics": [],
-      "rank": 190,
+      "rank": 211,
       "needs_review": false
     },
     {
@@ -4581,9 +5059,9 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 35818,
+      "stars": 37005,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:20Z",
+      "pushed_at": "2026-11-25T06:32:27Z",
       "topics": [
         "alt-tab",
         "app-uninstaller",
@@ -4602,7 +5080,7 @@
         "volume-mixer",
         "window-switcher"
       ],
-      "rank": 191,
+      "rank": 212,
       "needs_review": false
     },
     {
@@ -4613,11 +5091,11 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "Python",
-      "stars": 27809,
+      "stars": 27874,
       "archived": false,
-      "pushed_at": "2026-11-23T00:57:49Z",
+      "pushed_at": "2026-11-29T22:36:28Z",
       "topics": [],
-      "rank": 192,
+      "rank": 213,
       "needs_review": false
     },
     {
@@ -4628,9 +5106,9 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "TypeScript",
-      "stars": 4068,
+      "stars": 4111,
       "archived": false,
-      "pushed_at": "2026-11-21T23:19:23Z",
+      "pushed_at": "2026-11-28T22:04:49Z",
       "topics": [
         "brand-audits",
         "claude-code",
@@ -4639,6 +5117,7 @@
         "design-engineering",
         "design-md",
         "design-ops",
+        "design-system",
         "design-systems",
         "design-to-code",
         "design-tokens",
@@ -4650,10 +5129,9 @@
         "playwright",
         "reverse-engineering",
         "tailwind-css",
-        "token-drift",
-        "ui-audit"
+        "token-drift"
       ],
-      "rank": 193,
+      "rank": 214,
       "needs_review": false
     },
     {
@@ -4664,16 +5142,16 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Dart",
-      "stars": 100361,
+      "stars": 101499,
       "archived": false,
-      "pushed_at": "2026-11-23T02:48:04Z",
+      "pushed_at": "2026-11-24T15:18:45Z",
       "topics": [
         "dart",
         "file-sharing",
         "flutter",
         "flutter-apps"
       ],
-      "rank": 194,
+      "rank": 215,
       "needs_review": false
     },
     {
@@ -4686,9 +5164,9 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 16826,
+      "stars": 17114,
       "archived": false,
-      "pushed_at": "2026-10-22T18:42:22Z",
+      "pushed_at": "2026-11-27T03:07:43Z",
       "topics": [
         "agent-skills",
         "bilibili",
@@ -4697,7 +5175,7 @@
         "xiaohongshu",
         "youtube"
       ],
-      "rank": 195,
+      "rank": 216,
       "needs_review": false
     },
     {
@@ -4714,7 +5192,7 @@
       "archived": false,
       "pushed_at": "2026-08-15T15:39:25Z",
       "topics": [],
-      "rank": 196,
+      "rank": 217,
       "needs_review": false
     },
     {
@@ -4725,9 +5203,9 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "Python",
-      "stars": 21797,
+      "stars": 22131,
       "archived": false,
-      "pushed_at": "2026-11-23T08:20:14Z",
+      "pushed_at": "2026-11-29T02:55:01Z",
       "topics": [
         "3d",
         "ai-agents",
@@ -4740,7 +5218,7 @@
         "typescript",
         "webgl"
       ],
-      "rank": 197,
+      "rank": 218,
       "needs_review": false
     },
     {
@@ -4751,7 +5229,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "TypeScript",
-      "stars": 770,
+      "stars": 776,
       "archived": false,
       "pushed_at": "2026-11-21T00:54:08Z",
       "topics": [
@@ -4765,7 +5243,7 @@
         "multi-account",
         "privacy"
       ],
-      "rank": 198,
+      "rank": 219,
       "needs_review": false
     },
     {
@@ -4779,11 +5257,11 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 444,
+      "stars": 447,
       "archived": false,
       "pushed_at": "2026-04-16T10:29:18Z",
       "topics": [],
-      "rank": 199,
+      "rank": 220,
       "needs_review": false
     },
     {
@@ -4796,11 +5274,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 5692,
+      "stars": 5723,
       "archived": false,
       "pushed_at": "2026-09-03T04:15:13Z",
       "topics": [],
-      "rank": 200,
+      "rank": 221,
       "needs_review": false
     },
     {
@@ -4814,7 +5292,7 @@
         "Codex"
       ],
       "language": null,
-      "stars": 612,
+      "stars": 614,
       "archived": false,
       "pushed_at": "2026-11-20T14:35:12Z",
       "topics": [
@@ -4824,7 +5302,7 @@
         "photo-to-illustration",
         "prompt-engineering"
       ],
-      "rank": 201,
+      "rank": 222,
       "needs_review": false
     },
     {
@@ -4838,11 +5316,11 @@
         "Codex"
       ],
       "language": null,
-      "stars": 7547,
+      "stars": 7566,
       "archived": false,
       "pushed_at": "2026-08-13T15:12:25Z",
       "topics": [],
-      "rank": 202,
+      "rank": 223,
       "needs_review": false
     },
     {
@@ -4857,11 +5335,11 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 6964,
+      "stars": 7333,
       "archived": false,
       "pushed_at": "2026-11-09T14:58:55Z",
       "topics": [],
-      "rank": 203,
+      "rank": 224,
       "needs_review": false
     },
     {
@@ -4872,9 +5350,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "TypeScript",
-      "stars": 116106,
+      "stars": 118225,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:56Z",
+      "pushed_at": "2026-11-29T07:27:28Z",
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -4897,7 +5375,7 @@
         "project-management",
         "workflow-automation"
       ],
-      "rank": 204,
+      "rank": 225,
       "needs_review": false
     },
     {
@@ -4908,7 +5386,7 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2944,
+      "stars": 2954,
       "archived": false,
       "pushed_at": "2025-06-29T16:24:33Z",
       "topics": [
@@ -4925,7 +5403,7 @@
         "trading-bot",
         "trading-strategies"
       ],
-      "rank": 205,
+      "rank": 226,
       "needs_review": false
     },
     {
@@ -4940,7 +5418,7 @@
       "archived": false,
       "pushed_at": "2026-05-31T15:09:45Z",
       "topics": [],
-      "rank": 206,
+      "rank": 227,
       "needs_review": false
     },
     {
@@ -4951,9 +5429,9 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "TypeScript",
-      "stars": 19341,
+      "stars": 20177,
       "archived": false,
-      "pushed_at": "2026-11-21T14:24:36Z",
+      "pushed_at": "2026-11-25T00:03:42Z",
       "topics": [
         "bazi",
         "chinese-astrology",
@@ -4966,7 +5444,7 @@
         "zi-wei-dou-shu",
         "ziwei-doushu"
       ],
-      "rank": 207,
+      "rank": 228,
       "needs_review": false
     },
     {
@@ -4977,9 +5455,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "TypeScript",
-      "stars": 13190,
+      "stars": 13395,
       "archived": false,
-      "pushed_at": "2026-11-23T02:39:16Z",
+      "pushed_at": "2026-11-30T02:39:15Z",
       "topics": [
         "agentic-engineering",
         "agents",
@@ -4987,7 +5465,7 @@
         "enginering",
         "opencode"
       ],
-      "rank": 208,
+      "rank": 229,
       "needs_review": false
     },
     {
@@ -4998,7 +5476,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Swift",
-      "stars": 389,
+      "stars": 390,
       "archived": false,
       "pushed_at": "2026-10-30T02:51:01Z",
       "topics": [
@@ -5013,7 +5491,7 @@
         "swift",
         "swiftui"
       ],
-      "rank": 209,
+      "rank": 230,
       "needs_review": false
     },
     {
@@ -5024,14 +5502,14 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "JavaScript",
-      "stars": 12941,
+      "stars": 13025,
       "archived": false,
-      "pushed_at": "2026-11-23T00:12:44Z",
+      "pushed_at": "2026-11-30T00:12:56Z",
       "topics": [
         "fmhy",
         "freemediaheckyeah"
       ],
-      "rank": 210,
+      "rank": 231,
       "needs_review": false
     },
     {
@@ -5044,7 +5522,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 4709,
+      "stars": 4808,
       "archived": false,
       "pushed_at": "2026-11-15T14:19:27Z",
       "topics": [
@@ -5053,7 +5531,7 @@
         "creative-writing",
         "writing-skill"
       ],
-      "rank": 211,
+      "rank": 232,
       "needs_review": false
     },
     {
@@ -5066,11 +5544,11 @@
         "Skill"
       ],
       "language": null,
-      "stars": 1594,
+      "stars": 1595,
       "archived": true,
       "pushed_at": "2026-08-07T07:26:06Z",
       "topics": [],
-      "rank": 212,
+      "rank": 233,
       "needs_review": false
     },
     {
@@ -5085,7 +5563,7 @@
       "language": "Rust",
       "stars": 111,
       "archived": false,
-      "pushed_at": "2026-11-21T04:57:13Z",
+      "pushed_at": "2026-11-28T07:29:25Z",
       "topics": [
         "ai-agent",
         "claude-code",
@@ -5097,7 +5575,7 @@
         "tauri",
         "token-usage"
       ],
-      "rank": 213,
+      "rank": 234,
       "needs_review": false
     },
     {
@@ -5110,11 +5588,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 60,
+      "stars": 61,
       "archived": false,
       "pushed_at": "2026-08-11T11:44:34Z",
       "topics": [],
-      "rank": 214,
+      "rank": 235,
       "needs_review": false
     },
     {
@@ -5127,11 +5605,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 4227,
+      "stars": 4307,
       "archived": false,
       "pushed_at": "2026-08-17T17:53:04Z",
       "topics": [],
-      "rank": 215,
+      "rank": 236,
       "needs_review": false
     },
     {
@@ -5142,9 +5620,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "TypeScript",
-      "stars": 516,
+      "stars": 523,
       "archived": false,
-      "pushed_at": "2026-11-19T19:09:59Z",
+      "pushed_at": "2026-11-29T17:49:01Z",
       "topics": [
         "agent-memory",
         "claude-code",
@@ -5159,7 +5637,7 @@
         "note-taking",
         "open-code"
       ],
-      "rank": 216,
+      "rank": 237,
       "needs_review": false
     },
     {
@@ -5170,11 +5648,11 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "TypeScript",
-      "stars": 7059,
+      "stars": 7080,
       "archived": false,
-      "pushed_at": "2026-10-09T08:00:57Z",
+      "pushed_at": "2026-11-25T23:54:48Z",
       "topics": [],
-      "rank": 217,
+      "rank": 238,
       "needs_review": false
     },
     {
@@ -5185,7 +5663,7 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Jupyter Notebook",
-      "stars": 71185,
+      "stars": 71390,
       "archived": false,
       "pushed_at": "2026-11-15T19:46:34Z",
       "topics": [
@@ -5200,7 +5678,7 @@
         "nlp",
         "rnn"
       ],
-      "rank": 218,
+      "rank": 239,
       "needs_review": false
     },
     {
@@ -5211,7 +5689,7 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 25244,
+      "stars": 25347,
       "archived": false,
       "pushed_at": "2026-09-29T16:06:53Z",
       "topics": [
@@ -5223,7 +5701,7 @@
         "voice-clone",
         "zero-shot-tts"
       ],
-      "rank": 219,
+      "rank": 240,
       "needs_review": false
     },
     {
@@ -5238,9 +5716,9 @@
         "小红书"
       ],
       "language": "JavaScript",
-      "stars": 613,
+      "stars": 617,
       "archived": false,
-      "pushed_at": "2026-11-22T14:56:53Z",
+      "pushed_at": "2026-11-28T07:41:34Z",
       "topics": [
         "canvas",
         "chinese-content",
@@ -5251,7 +5729,7 @@
         "wechat",
         "xiaohongshu"
       ],
-      "rank": 220,
+      "rank": 241,
       "needs_review": false
     },
     {
@@ -5264,7 +5742,7 @@
         "Windows"
       ],
       "language": "Go",
-      "stars": 4155,
+      "stars": 4253,
       "archived": false,
       "pushed_at": "2026-11-11T15:30:16Z",
       "topics": [
@@ -5277,7 +5755,7 @@
         "windows-10",
         "windows-11"
       ],
-      "rank": 221,
+      "rank": 242,
       "needs_review": false
     },
     {
@@ -5290,11 +5768,11 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 1495,
+      "stars": 1508,
       "archived": false,
       "pushed_at": "2026-11-04T09:56:21Z",
       "topics": [],
-      "rank": 222,
+      "rank": 243,
       "needs_review": false
     },
     {
@@ -5307,9 +5785,9 @@
         "自托管"
       ],
       "language": "TypeScript",
-      "stars": 20508,
+      "stars": 20572,
       "archived": false,
-      "pushed_at": "2026-11-18T22:26:51Z",
+      "pushed_at": "2026-11-26T02:36:20Z",
       "topics": [
         "bookmark",
         "bookmark-manager",
@@ -5320,7 +5798,7 @@
         "self-hosted",
         "typescript"
       ],
-      "rank": 223,
+      "rank": 244,
       "needs_review": false
     },
     {
@@ -5331,11 +5809,11 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "TypeScript",
-      "stars": 609,
+      "stars": 613,
       "archived": false,
       "pushed_at": "2026-08-08T06:24:59Z",
       "topics": [],
-      "rank": 224,
+      "rank": 245,
       "needs_review": false
     },
     {
@@ -5346,9 +5824,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "Rust",
-      "stars": 1523,
+      "stars": 1556,
       "archived": false,
-      "pushed_at": "2026-11-21T00:55:36Z",
+      "pushed_at": "2026-11-23T10:50:50Z",
       "topics": [
         "ai-agents",
         "alacritty",
@@ -5371,7 +5849,7 @@
         "tmux",
         "windows"
       ],
-      "rank": 225,
+      "rank": 246,
       "needs_review": false
     },
     {
@@ -5382,7 +5860,7 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": null,
-      "stars": 885,
+      "stars": 892,
       "archived": false,
       "pushed_at": "2026-08-10T16:49:54Z",
       "topics": [
@@ -5394,7 +5872,7 @@
         "video-production",
         "visual-journalism"
       ],
-      "rank": 226,
+      "rank": 247,
       "needs_review": false
     },
     {
@@ -5411,7 +5889,7 @@
       "archived": false,
       "pushed_at": "2026-07-30T14:03:56Z",
       "topics": [],
-      "rank": 227,
+      "rank": 248,
       "needs_review": false
     },
     {
@@ -5429,7 +5907,7 @@
         "hugo",
         "theme"
       ],
-      "rank": 228,
+      "rank": 249,
       "needs_review": false
     },
     {
@@ -5440,9 +5918,9 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "TypeScript",
-      "stars": 205,
+      "stars": 206,
       "archived": false,
-      "pushed_at": "2026-11-22T13:37:01Z",
+      "pushed_at": "2026-11-23T10:53:21Z",
       "topics": [
         "hugo",
         "hugo-theme",
@@ -5452,7 +5930,7 @@
         "portfolio-site",
         "solidjs"
       ],
-      "rank": 229,
+      "rank": 250,
       "needs_review": false
     },
     {
@@ -5463,9 +5941,9 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "Go",
-      "stars": 90550,
+      "stars": 90598,
       "archived": false,
-      "pushed_at": "2026-11-19T17:42:51Z",
+      "pushed_at": "2026-11-27T19:21:36Z",
       "topics": [
         "blog-engine",
         "cms",
@@ -5475,7 +5953,7 @@
         "hugo",
         "static-site-generator"
       ],
-      "rank": 230,
+      "rank": 251,
       "needs_review": false
     },
     {
@@ -5494,7 +5972,7 @@
         "hugo",
         "hugo-theme"
       ],
-      "rank": 231,
+      "rank": 252,
       "needs_review": false
     },
     {
@@ -5505,9 +5983,9 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "Vue",
-      "stars": 5389,
+      "stars": 5407,
       "archived": false,
-      "pushed_at": "2026-11-19T04:06:23Z",
+      "pushed_at": "2026-11-26T07:36:56Z",
       "topics": [
         "docker",
         "gin",
@@ -5522,7 +6000,7 @@
         "synology",
         "vue3"
       ],
-      "rank": 232,
+      "rank": 253,
       "needs_review": false
     },
     {
@@ -5533,9 +6011,9 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "JavaScript",
-      "stars": 6876,
+      "stars": 7074,
       "archived": false,
-      "pushed_at": "2026-11-23T00:30:12Z",
+      "pushed_at": "2026-11-30T00:30:57Z",
       "topics": [
         "github",
         "greasemonkey",
@@ -5543,7 +6021,7 @@
         "tampermonkey",
         "userscript"
       ],
-      "rank": 233,
+      "rank": 254,
       "needs_review": false
     },
     {
@@ -5554,9 +6032,9 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Swift",
-      "stars": 1484,
+      "stars": 1514,
       "archived": false,
-      "pushed_at": "2026-11-18T17:40:14Z",
+      "pushed_at": "2026-11-28T12:20:36Z",
       "topics": [
         "brew",
         "homebrew",
@@ -5565,7 +6043,7 @@
         "swift",
         "swiftui"
       ],
-      "rank": 234,
+      "rank": 255,
       "needs_review": false
     },
     {
@@ -5576,9 +6054,9 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "TypeScript",
-      "stars": 909,
+      "stars": 906,
       "archived": false,
-      "pushed_at": "2026-11-16T11:22:36Z",
+      "pushed_at": "2026-11-28T18:27:16Z",
       "topics": [
         "awesome",
         "awesome-list",
@@ -5588,7 +6066,7 @@
         "solidity",
         "web3"
       ],
-      "rank": 235,
+      "rank": 256,
       "needs_review": false
     },
     {
@@ -5602,11 +6080,11 @@
         "公众号"
       ],
       "language": "JavaScript",
-      "stars": 143,
+      "stars": 150,
       "archived": false,
       "pushed_at": "2026-10-21T11:42:24Z",
       "topics": [],
-      "rank": 236,
+      "rank": 257,
       "needs_review": false
     },
     {
@@ -5619,15 +6097,15 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 761,
+      "stars": 764,
       "archived": false,
-      "pushed_at": "2026-11-03T04:34:21Z",
+      "pushed_at": "2026-11-23T18:03:06Z",
       "topics": [
         "bookmark",
         "cloudflare",
         "navigation"
       ],
-      "rank": 237,
+      "rank": 258,
       "needs_review": false
     },
     {
@@ -5640,9 +6118,9 @@
         "Windows"
       ],
       "language": "C#",
-      "stars": 4440,
+      "stars": 4509,
       "archived": false,
-      "pushed_at": "2026-11-21T06:34:46Z",
+      "pushed_at": "2026-11-28T20:55:20Z",
       "topics": [
         "csharp",
         "digital-signature",
@@ -5665,30 +6143,7 @@
         "windows",
         "wpf"
       ],
-      "rank": 238,
-      "needs_review": false
-    },
-    {
-      "name": "AZeC4/TelegramGroup",
-      "url": "https://github.com/AZeC4/TelegramGroup",
-      "description": "2026最新悄咪咪收集的10000+个Telegram群合集，附全网最有趣好用的机器人BOT🤖【dianbaodaohang.com】",
-      "description_source": "GitHub 简介",
-      "category": "学习、生活与资源导航",
-      "tags": [],
-      "language": null,
-      "stars": 24160,
-      "archived": false,
-      "pushed_at": "2026-11-01T09:54:32Z",
-      "topics": [
-        "telegram",
-        "telegram-api",
-        "telegram-bot",
-        "telegram-bot-api",
-        "telegram-bots",
-        "telegram-channel",
-        "telegramgroups"
-      ],
-      "rank": 239,
+      "rank": 259,
       "needs_review": false
     },
     {
@@ -5701,9 +6156,9 @@
         "Skill"
       ],
       "language": "Markdown",
-      "stars": 58953,
+      "stars": 61266,
       "archived": false,
-      "pushed_at": "2026-11-15T12:42:50Z",
+      "pushed_at": "2026-11-29T17:58:00Z",
       "topics": [
         "agent-skills",
         "animation",
@@ -5712,7 +6167,7 @@
         "cursor",
         "design-engineering"
       ],
-      "rank": 240,
+      "rank": 260,
       "needs_review": false
     },
     {
@@ -5725,11 +6180,11 @@
         "Skill"
       ],
       "language": null,
-      "stars": 63,
+      "stars": 66,
       "archived": false,
       "pushed_at": "2026-06-16T07:53:32Z",
       "topics": [],
-      "rank": 241,
+      "rank": 261,
       "needs_review": false
     },
     {
@@ -5740,11 +6195,11 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "Python",
-      "stars": 13730,
+      "stars": 13888,
       "archived": false,
       "pushed_at": "2026-09-02T04:19:00Z",
       "topics": [],
-      "rank": 242,
+      "rank": 262,
       "needs_review": false
     },
     {
@@ -5755,11 +6210,11 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 6110,
+      "stars": 7172,
       "archived": false,
       "pushed_at": "2026-04-07T02:54:52Z",
       "topics": [],
-      "rank": 243,
+      "rank": 263,
       "needs_review": false
     },
     {
@@ -5770,9 +6225,9 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "TypeScript",
-      "stars": 10327,
+      "stars": 10342,
       "archived": false,
-      "pushed_at": "2026-11-23T04:36:27Z",
+      "pushed_at": "2026-11-28T05:25:10Z",
       "topics": [
         "ai-image-generation",
         "ai-prompts",
@@ -5791,7 +6246,7 @@
         "prompts",
         "text-rendering"
       ],
-      "rank": 244,
+      "rank": 264,
       "needs_review": false
     },
     {
@@ -5802,7 +6257,7 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "Markdown",
-      "stars": 209021,
+      "stars": 209612,
       "archived": false,
       "pushed_at": "2026-08-12T10:36:46Z",
       "topics": [
@@ -5822,7 +6277,7 @@
         "internet-infrastructure",
         "nameserver"
       ],
-      "rank": 245,
+      "rank": 265,
       "needs_review": false
     },
     {
@@ -5833,9 +6288,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "Python",
-      "stars": 38122,
+      "stars": 38320,
       "archived": false,
-      "pushed_at": "2026-11-23T05:02:56Z",
+      "pushed_at": "2026-11-30T02:24:57Z",
       "topics": [
         "agent",
         "agent-harness",
@@ -5854,7 +6309,7 @@
         "super-agent",
         "webui"
       ],
-      "rank": 246,
+      "rank": 266,
       "needs_review": false
     },
     {
@@ -5867,7 +6322,7 @@
       "language": "Python",
       "stars": 113,
       "archived": false,
-      "pushed_at": "2026-11-23T03:46:53Z",
+      "pushed_at": "2026-11-30T02:01:30Z",
       "topics": [
         "a-shares",
         "ai",
@@ -5877,7 +6332,7 @@
         "stock-market",
         "vercel"
       ],
-      "rank": 247,
+      "rank": 267,
       "needs_review": false
     },
     {
@@ -5892,11 +6347,11 @@
         "小红书"
       ],
       "language": null,
-      "stars": 1021,
+      "stars": 1028,
       "archived": false,
       "pushed_at": "2026-07-15T13:36:54Z",
       "topics": [],
-      "rank": 248,
+      "rank": 268,
       "needs_review": false
     },
     {
@@ -5910,7 +6365,7 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 38214,
+      "stars": 38287,
       "archived": false,
       "pushed_at": "2026-08-02T01:55:40Z",
       "topics": [
@@ -5935,7 +6390,7 @@
         "stt",
         "whatsapp-ai"
       ],
-      "rank": 249,
+      "rank": 269,
       "needs_review": false
     },
     {
@@ -5946,11 +6401,11 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "Swift",
-      "stars": 6087,
+      "stars": 6357,
       "archived": false,
-      "pushed_at": "2026-11-20T05:28:44Z",
+      "pushed_at": "2026-11-26T05:10:16Z",
       "topics": [],
-      "rank": 250,
+      "rank": 270,
       "needs_review": false
     },
     {
@@ -5963,9 +6418,9 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 73027,
+      "stars": 77565,
       "archived": false,
-      "pushed_at": "2026-11-23T01:00:01Z",
+      "pushed_at": "2026-11-29T18:42:50Z",
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -5988,7 +6443,7 @@
         "twitter",
         "youtube"
       ],
-      "rank": 251,
+      "rank": 271,
       "needs_review": false
     },
     {
@@ -6001,11 +6456,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 790,
+      "stars": 791,
       "archived": false,
       "pushed_at": "2026-11-06T11:48:18Z",
       "topics": [],
-      "rank": 252,
+      "rank": 272,
       "needs_review": false
     },
     {
@@ -6018,11 +6473,11 @@
         "小红书"
       ],
       "language": "Python",
-      "stars": 71658,
+      "stars": 71962,
       "archived": false,
-      "pushed_at": "2026-11-21T11:30:38Z",
+      "pushed_at": "2026-11-26T06:26:30Z",
       "topics": [],
-      "rank": 253,
+      "rank": 273,
       "needs_review": false
     },
     {
@@ -6033,9 +6488,9 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "JavaScript",
-      "stars": 70839,
+      "stars": 71102,
       "archived": false,
-      "pushed_at": "2026-11-14T10:11:58Z",
+      "pushed_at": "2026-11-25T06:56:57Z",
       "topics": [
         "ai-literacy",
         "chinese",
@@ -6045,7 +6500,7 @@
         "self-directed-learning",
         "tutorial"
       ],
-      "rank": 254,
+      "rank": 274,
       "needs_review": false
     },
     {
@@ -6059,11 +6514,11 @@
         "公众号"
       ],
       "language": "Python",
-      "stars": 143,
+      "stars": 147,
       "archived": false,
       "pushed_at": "2026-08-05T01:42:58Z",
       "topics": [],
-      "rank": 255,
+      "rank": 275,
       "needs_review": false
     },
     {
@@ -6076,7 +6531,7 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 1145,
+      "stars": 1181,
       "archived": false,
       "pushed_at": "2026-11-18T11:17:31Z",
       "topics": [
@@ -6092,7 +6547,7 @@
         "price-comparison",
         "sd2"
       ],
-      "rank": 256,
+      "rank": 276,
       "needs_review": false
     },
     {
@@ -6107,7 +6562,7 @@
       "archived": false,
       "pushed_at": "2026-07-23T04:14:30Z",
       "topics": [],
-      "rank": 257,
+      "rank": 277,
       "needs_review": false
     },
     {
@@ -6129,7 +6584,7 @@
         "grok-video",
         "grok-web"
       ],
-      "rank": 258,
+      "rank": 278,
       "needs_review": false
     },
     {
@@ -6140,11 +6595,11 @@
       "category": "待确认用途",
       "tags": [],
       "language": "JavaScript",
-      "stars": 10940,
+      "stars": 10975,
       "archived": false,
       "pushed_at": "2026-11-07T11:51:48Z",
       "topics": [],
-      "rank": 259,
+      "rank": 279,
       "needs_review": true
     },
     {
@@ -6155,11 +6610,11 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "Rust",
-      "stars": 27834,
+      "stars": 27956,
       "archived": false,
       "pushed_at": "2026-09-29T16:57:13Z",
       "topics": [],
-      "rank": 260,
+      "rank": 280,
       "needs_review": false
     },
     {
@@ -6172,7 +6627,7 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 10251,
+      "stars": 10316,
       "archived": false,
       "pushed_at": "2026-07-09T07:54:56Z",
       "topics": [
@@ -6192,7 +6647,7 @@
         "volume-control",
         "volume-mixer"
       ],
-      "rank": 261,
+      "rank": 281,
       "needs_review": false
     },
     {
@@ -6203,9 +6658,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "TypeScript",
-      "stars": 3930,
+      "stars": 3957,
       "archived": false,
-      "pushed_at": "2026-10-08T07:05:00Z",
+      "pushed_at": "2026-11-24T09:44:00Z",
       "topics": [
         "agent-collaboration",
         "agent-orchestration",
@@ -6228,7 +6683,7 @@
         "shared-context",
         "vibe-coding"
       ],
-      "rank": 262,
+      "rank": 282,
       "needs_review": false
     },
     {
@@ -6239,7 +6694,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Go",
-      "stars": 819,
+      "stars": 823,
       "archived": false,
       "pushed_at": "2026-06-14T11:34:38Z",
       "topics": [
@@ -6251,7 +6706,7 @@
         "wake-on-lan",
         "web-interface"
       ],
-      "rank": 263,
+      "rank": 283,
       "needs_review": false
     },
     {
@@ -6262,7 +6717,7 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 1042,
+      "stars": 1051,
       "archived": false,
       "pushed_at": "2026-07-29T01:07:27Z",
       "topics": [
@@ -6272,7 +6727,7 @@
         "video",
         "yt-dlp"
       ],
-      "rank": 264,
+      "rank": 284,
       "needs_review": false
     },
     {
@@ -6283,7 +6738,7 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "Python",
-      "stars": 948,
+      "stars": 947,
       "archived": false,
       "pushed_at": "2026-05-15T08:41:27Z",
       "topics": [
@@ -6302,7 +6757,7 @@
         "stripe",
         "web-scraping"
       ],
-      "rank": 265,
+      "rank": 285,
       "needs_review": false
     },
     {
@@ -6313,11 +6768,11 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "TypeScript",
-      "stars": 1801,
+      "stars": 1806,
       "archived": false,
       "pushed_at": "2026-10-10T09:55:07Z",
       "topics": [],
-      "rank": 266,
+      "rank": 286,
       "needs_review": false
     },
     {
@@ -6332,7 +6787,7 @@
       "archived": false,
       "pushed_at": "2026-07-09T10:43:39Z",
       "topics": [],
-      "rank": 267,
+      "rank": 287,
       "needs_review": false
     },
     {
@@ -6345,11 +6800,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 267,
+      "stars": 268,
       "archived": false,
       "pushed_at": "2026-07-14T03:14:12Z",
       "topics": [],
-      "rank": 268,
+      "rank": 288,
       "needs_review": false
     },
     {
@@ -6362,7 +6817,7 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 10996,
+      "stars": 11321,
       "archived": false,
       "pushed_at": "2026-11-06T08:26:30Z",
       "topics": [
@@ -6381,7 +6836,7 @@
         "slide-generator",
         "slides"
       ],
-      "rank": 269,
+      "rank": 289,
       "needs_review": false
     },
     {
@@ -6392,9 +6847,9 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": null,
-      "stars": 32308,
+      "stars": 32505,
       "archived": false,
-      "pushed_at": "2026-11-23T08:32:12Z",
+      "pushed_at": "2026-11-29T23:02:42Z",
       "topics": [
         "adblock",
         "gfw",
@@ -6402,7 +6857,7 @@
         "shadowrocket",
         "v2ray"
       ],
-      "rank": 270,
+      "rank": 290,
       "needs_review": false
     },
     {
@@ -6415,11 +6870,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 1764,
+      "stars": 1777,
       "archived": false,
       "pushed_at": "2026-09-21T05:44:30Z",
       "topics": [],
-      "rank": 271,
+      "rank": 291,
       "needs_review": false
     },
     {
@@ -6430,11 +6885,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 8279,
+      "stars": 8377,
       "archived": false,
       "pushed_at": "2026-10-03T01:39:10Z",
       "topics": [],
-      "rank": 272,
+      "rank": 292,
       "needs_review": false
     },
     {
@@ -6447,11 +6902,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 3376,
+      "stars": 3398,
       "archived": false,
       "pushed_at": "2026-01-19T03:07:23Z",
       "topics": [],
-      "rank": 273,
+      "rank": 293,
       "needs_review": false
     },
     {
@@ -6462,7 +6917,7 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": null,
-      "stars": 1918,
+      "stars": 1956,
       "archived": false,
       "pushed_at": "2026-11-02T09:31:44Z",
       "topics": [
@@ -6481,7 +6936,7 @@
         "trading",
         "us-stocks"
       ],
-      "rank": 274,
+      "rank": 294,
       "needs_review": false
     },
     {
@@ -6494,11 +6949,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 7675,
+      "stars": 7729,
       "archived": false,
-      "pushed_at": "2026-11-18T07:17:50Z",
+      "pushed_at": "2026-11-23T16:52:57Z",
       "topics": [],
-      "rank": 275,
+      "rank": 295,
       "needs_review": false
     },
     {
@@ -6509,7 +6964,7 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2607,
+      "stars": 2606,
       "archived": false,
       "pushed_at": "2026-10-21T05:51:53Z",
       "topics": [
@@ -6522,7 +6977,7 @@
         "hacker-news",
         "nextjs"
       ],
-      "rank": 276,
+      "rank": 296,
       "needs_review": false
     },
     {
@@ -6535,7 +6990,7 @@
         "公众号"
       ],
       "language": null,
-      "stars": 318,
+      "stars": 317,
       "archived": false,
       "pushed_at": "2023-08-09T07:00:50Z",
       "topics": [
@@ -6544,7 +6999,7 @@
         "wechat",
         "writing"
       ],
-      "rank": 277,
+      "rank": 297,
       "needs_review": false
     },
     {
@@ -6564,7 +7019,7 @@
         "homelab",
         "openwrt"
       ],
-      "rank": 278,
+      "rank": 298,
       "needs_review": false
     },
     {
@@ -6575,11 +7030,11 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Python",
-      "stars": 175,
+      "stars": 176,
       "archived": false,
       "pushed_at": "2026-10-24T16:36:08Z",
       "topics": [],
-      "rank": 279,
+      "rank": 299,
       "needs_review": false
     },
     {
@@ -6590,9 +7045,9 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": "Python",
-      "stars": 500928,
+      "stars": 502113,
       "archived": false,
-      "pushed_at": "2026-11-22T19:57:21Z",
+      "pushed_at": "2026-11-29T20:48:02Z",
       "topics": [
         "api",
         "apis",
@@ -6608,7 +7063,7 @@
         "resources",
         "software"
       ],
-      "rank": 280,
+      "rank": 300,
       "needs_review": false
     },
     {
@@ -6619,7 +7074,7 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "Python",
-      "stars": 16664,
+      "stars": 16675,
       "archived": false,
       "pushed_at": "2026-09-25T03:56:21Z",
       "topics": [
@@ -6628,7 +7083,7 @@
         "browser-use-box",
         "cloud-browser"
       ],
-      "rank": 281,
+      "rank": 301,
       "needs_review": false
     },
     {
@@ -6642,9 +7097,9 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 15535,
+      "stars": 17600,
       "archived": false,
-      "pushed_at": "2026-11-23T08:59:31Z",
+      "pushed_at": "2026-11-30T02:24:12Z",
       "topics": [
         "agent-skills",
         "ai",
@@ -6667,7 +7122,7 @@
         "video-editing",
         "video-generation"
       ],
-      "rank": 282,
+      "rank": 302,
       "needs_review": false
     },
     {
@@ -6678,9 +7133,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 1104,
+      "stars": 1110,
       "archived": false,
-      "pushed_at": "2026-11-17T06:10:09Z",
+      "pushed_at": "2026-11-27T09:55:25Z",
       "topics": [
         "agent",
         "ai",
@@ -6693,7 +7148,7 @@
         "terminal",
         "vibe-coding"
       ],
-      "rank": 283,
+      "rank": 303,
       "needs_review": false
     },
     {
@@ -6706,7 +7161,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 4174,
+      "stars": 4188,
       "archived": false,
       "pushed_at": "2026-10-11T06:10:53Z",
       "topics": [
@@ -6718,7 +7173,7 @@
         "stock-research",
         "supply-chain"
       ],
-      "rank": 284,
+      "rank": 304,
       "needs_review": false
     },
     {
@@ -6729,7 +7184,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 2234,
+      "stars": 2238,
       "archived": false,
       "pushed_at": "2026-11-19T04:42:24Z",
       "topics": [
@@ -6738,7 +7193,7 @@
         "simyo",
         "tools"
       ],
-      "rank": 285,
+      "rank": 305,
       "needs_review": false
     },
     {
@@ -6749,9 +7204,9 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "Python",
-      "stars": 73795,
+      "stars": 75373,
       "archived": false,
-      "pushed_at": "2026-11-23T08:52:25Z",
+      "pushed_at": "2026-11-29T15:09:22Z",
       "topics": [
         "a-stock",
         "ai-agent",
@@ -6761,7 +7216,7 @@
         "quantitative-finance",
         "quantitative-trading"
       ],
-      "rank": 286,
+      "rank": 306,
       "needs_review": false
     },
     {
@@ -6772,9 +7227,9 @@
       "category": "写作、运营与内容采集",
       "tags": [],
       "language": "TypeScript",
-      "stars": 28614,
+      "stars": 28878,
       "archived": false,
-      "pushed_at": "2026-11-16T10:34:40Z",
+      "pushed_at": "2026-11-27T13:58:30Z",
       "topics": [
         "agent-skills",
         "auto-publish",
@@ -6793,7 +7248,7 @@
         "tool",
         "xiaohongshu"
       ],
-      "rank": 287,
+      "rank": 307,
       "needs_review": false
     },
     {
@@ -6806,11 +7261,11 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 944,
+      "stars": 942,
       "archived": false,
-      "pushed_at": "2026-07-25T16:44:45Z",
+      "pushed_at": "2026-11-28T04:55:29Z",
       "topics": [],
-      "rank": 288,
+      "rank": 308,
       "needs_review": false
     },
     {
@@ -6823,11 +7278,11 @@
         "Codex"
       ],
       "language": "Rust",
-      "stars": 33314,
+      "stars": 33422,
       "archived": false,
-      "pushed_at": "2026-11-22T20:24:06Z",
+      "pushed_at": "2026-11-29T17:40:25Z",
       "topics": [],
-      "rank": 289,
+      "rank": 309,
       "needs_review": false
     },
     {
@@ -6838,9 +7293,9 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "TypeScript",
-      "stars": 109063,
+      "stars": 110236,
       "archived": false,
-      "pushed_at": "2026-11-23T06:55:40Z",
+      "pushed_at": "2026-11-30T02:18:57Z",
       "topics": [
         "agent-skills",
         "ai-design",
@@ -6863,7 +7318,7 @@
         "ui-generator",
         "vibe-coding"
       ],
-      "rank": 290,
+      "rank": 310,
       "needs_review": false
     },
     {
@@ -6874,9 +7329,9 @@
       "category": "办公、文档与演示",
       "tags": [],
       "language": "HTML",
-      "stars": 12620,
+      "stars": 12666,
       "archived": false,
-      "pushed_at": "2026-11-21T11:49:40Z",
+      "pushed_at": "2026-11-25T01:05:20Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -6887,7 +7342,7 @@
         "pptx",
         "typesetting"
       ],
-      "rank": 291,
+      "rank": 311,
       "needs_review": false
     },
     {
@@ -6900,10 +7355,10 @@
         "Codex",
         "Claude"
       ],
-      "language": "Rust",
-      "stars": 3580,
+      "language": "TypeScript",
+      "stars": 3604,
       "archived": false,
-      "pushed_at": "2026-11-23T05:20:45Z",
+      "pushed_at": "2026-11-29T22:13:41Z",
       "topics": [
         "ai-assistants",
         "ai-tools",
@@ -6922,7 +7377,7 @@
         "rust",
         "zcode"
       ],
-      "rank": 292,
+      "rank": 312,
       "needs_review": false
     },
     {
@@ -6937,7 +7392,7 @@
         "公众号"
       ],
       "language": "TypeScript",
-      "stars": 13175,
+      "stars": 13194,
       "archived": false,
       "pushed_at": "2026-11-09T06:17:13Z",
       "topics": [
@@ -6946,7 +7401,7 @@
         "wechat-article",
         "wechat-download"
       ],
-      "rank": 293,
+      "rank": 313,
       "needs_review": false
     },
     {
@@ -6959,7 +7414,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 4568,
+      "stars": 4606,
       "archived": false,
       "pushed_at": "2026-09-19T18:18:50Z",
       "topics": [
@@ -6968,7 +7423,7 @@
         "seedance-2",
         "video-prompt"
       ],
-      "rank": 294,
+      "rank": 314,
       "needs_review": false
     },
     {
@@ -6979,9 +7434,9 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 7295,
+      "stars": 7460,
       "archived": false,
-      "pushed_at": "2026-11-23T02:31:41Z",
+      "pushed_at": "2026-11-28T07:24:03Z",
       "topics": [
         "ai",
         "ai-short-drama",
@@ -6989,7 +7444,7 @@
         "storyboarding",
         "video-generation"
       ],
-      "rank": 295,
+      "rank": 315,
       "needs_review": false
     },
     {
@@ -7003,11 +7458,11 @@
         "小红书"
       ],
       "language": "TypeScript",
-      "stars": 2620,
+      "stars": 2638,
       "archived": false,
       "pushed_at": "2026-11-04T11:27:52Z",
       "topics": [],
-      "rank": 296,
+      "rank": 316,
       "needs_review": false
     },
     {
@@ -7022,7 +7477,7 @@
         "Claude"
       ],
       "language": "Python",
-      "stars": 6540,
+      "stars": 6571,
       "archived": false,
       "pushed_at": "2026-10-22T16:49:15Z",
       "topics": [
@@ -7032,7 +7487,7 @@
         "notebooklm",
         "skill"
       ],
-      "rank": 297,
+      "rank": 317,
       "needs_review": false
     },
     {
@@ -7043,9 +7498,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 20648,
+      "stars": 20704,
       "archived": false,
-      "pushed_at": "2026-11-23T04:37:59Z",
+      "pushed_at": "2026-11-29T19:26:35Z",
       "topics": [
         "audiobook",
         "audiobooks",
@@ -7064,7 +7519,7 @@
         "windows",
         "xtts"
       ],
-      "rank": 298,
+      "rank": 318,
       "needs_review": false
     },
     {
@@ -7075,7 +7530,7 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "Python",
-      "stars": 17430,
+      "stars": 17433,
       "archived": false,
       "pushed_at": "2026-07-18T06:23:28Z",
       "topics": [
@@ -7100,7 +7555,7 @@
         "text-to-image",
         "visual-ai"
       ],
-      "rank": 299,
+      "rank": 319,
       "needs_review": false
     },
     {
@@ -7111,11 +7566,11 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "JavaScript",
-      "stars": 3882,
+      "stars": 3891,
       "archived": false,
       "pushed_at": "2026-01-08T13:39:25Z",
       "topics": [],
-      "rank": 300,
+      "rank": 320,
       "needs_review": false
     },
     {
@@ -7128,9 +7583,9 @@
         "Windows"
       ],
       "language": "Shell",
-      "stars": 75911,
+      "stars": 76626,
       "archived": false,
-      "pushed_at": "2026-11-23T04:02:56Z",
+      "pushed_at": "2026-11-29T12:50:36Z",
       "topics": [
         "analyzer",
         "appcleaner",
@@ -7153,7 +7608,7 @@
         "uninstall",
         "windows"
       ],
-      "rank": 301,
+      "rank": 321,
       "needs_review": false
     },
     {
@@ -7166,11 +7621,11 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 11536,
+      "stars": 11619,
       "archived": false,
-      "pushed_at": "2026-11-17T10:15:30Z",
+      "pushed_at": "2026-11-27T03:28:26Z",
       "topics": [],
-      "rank": 302,
+      "rank": 322,
       "needs_review": false
     },
     {
@@ -7181,7 +7636,7 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Kotlin",
-      "stars": 58166,
+      "stars": 58342,
       "archived": false,
       "pushed_at": "2026-11-22T01:04:19Z",
       "topics": [
@@ -7197,7 +7652,7 @@
         "trojan",
         "v2ray"
       ],
-      "rank": 303,
+      "rank": 323,
       "needs_review": false
     },
     {
@@ -7210,9 +7665,9 @@
         "Skill"
       ],
       "language": "JavaScript",
-      "stars": 36065,
+      "stars": 36273,
       "archived": false,
-      "pushed_at": "2026-11-18T01:35:37Z",
+      "pushed_at": "2026-11-23T15:59:40Z",
       "topics": [
         "agents",
         "ai-image-generation",
@@ -7225,7 +7680,7 @@
         "skills",
         "workflow-automation"
       ],
-      "rank": 304,
+      "rank": 324,
       "needs_review": false
     },
     {
@@ -7239,9 +7694,9 @@
         "Claude"
       ],
       "language": "Rust",
-      "stars": 156535,
+      "stars": 158023,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:12Z",
+      "pushed_at": "2026-11-30T01:01:15Z",
       "topics": [
         "ai-tools",
         "claude-code",
@@ -7263,7 +7718,7 @@
         "tauri",
         "wsl-support"
       ],
-      "rank": 305,
+      "rank": 325,
       "needs_review": false
     },
     {
@@ -7276,16 +7731,16 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 145469,
+      "stars": 146233,
       "archived": false,
-      "pushed_at": "2026-11-18T05:25:32Z",
+      "pushed_at": "2026-11-29T20:52:57Z",
       "topics": [
         "agents",
         "llms",
         "python",
         "rag"
       ],
-      "rank": 306,
+      "rank": 326,
       "needs_review": false
     },
     {
@@ -7298,7 +7753,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 6064,
+      "stars": 6090,
       "archived": false,
       "pushed_at": "2026-10-27T14:12:42Z",
       "topics": [
@@ -7313,7 +7768,7 @@
         "nous-research",
         "skills"
       ],
-      "rank": 307,
+      "rank": 327,
       "needs_review": false
     },
     {
@@ -7324,9 +7779,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "Python",
-      "stars": 14983,
+      "stars": 15443,
       "archived": false,
-      "pushed_at": "2026-11-23T00:02:36Z",
+      "pushed_at": "2026-11-29T00:01:53Z",
       "topics": [
         "aggregator",
         "feishu-bot",
@@ -7337,7 +7792,7 @@
         "python",
         "webhook"
       ],
-      "rank": 308,
+      "rank": 328,
       "needs_review": false
     },
     {
@@ -7348,11 +7803,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 31466,
+      "stars": 31739,
       "archived": false,
       "pushed_at": "2026-10-08T22:17:01Z",
       "topics": [],
-      "rank": 309,
+      "rank": 329,
       "needs_review": false
     },
     {
@@ -7367,7 +7822,7 @@
       "archived": false,
       "pushed_at": "2026-03-14T12:56:54Z",
       "topics": [],
-      "rank": 310,
+      "rank": 330,
       "needs_review": false
     },
     {
@@ -7378,7 +7833,7 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 13466,
+      "stars": 13480,
       "archived": false,
       "pushed_at": "2026-07-13T01:28:10Z",
       "topics": [
@@ -7402,7 +7857,7 @@
         "whisperx",
         "yt-dlp"
       ],
-      "rank": 311,
+      "rank": 331,
       "needs_review": false
     },
     {
@@ -7419,7 +7874,7 @@
       "archived": false,
       "pushed_at": "2026-04-06T11:59:14Z",
       "topics": [],
-      "rank": 312,
+      "rank": 332,
       "needs_review": false
     },
     {
@@ -7436,7 +7891,7 @@
       "archived": false,
       "pushed_at": "2026-04-07T13:15:15Z",
       "topics": [],
-      "rank": 313,
+      "rank": 333,
       "needs_review": false
     },
     {
@@ -7449,7 +7904,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 1348,
+      "stars": 1355,
       "archived": false,
       "pushed_at": "2026-10-13T06:56:15Z",
       "topics": [
@@ -7474,7 +7929,7 @@
         "skills",
         "twitter"
       ],
-      "rank": 314,
+      "rank": 334,
       "needs_review": false
     },
     {
@@ -7489,7 +7944,7 @@
       "archived": false,
       "pushed_at": "2026-05-17T09:48:12Z",
       "topics": [],
-      "rank": 315,
+      "rank": 335,
       "needs_review": false
     },
     {
@@ -7500,7 +7955,7 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 30443,
+      "stars": 30617,
       "archived": false,
       "pushed_at": "2026-06-14T12:40:58Z",
       "topics": [
@@ -7510,7 +7965,7 @@
         "tts",
         "video-generation"
       ],
-      "rank": 316,
+      "rank": 336,
       "needs_review": false
     },
     {
@@ -7521,11 +7976,11 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "Zig",
-      "stars": 64359,
+      "stars": 64615,
       "archived": false,
-      "pushed_at": "2026-11-23T03:58:05Z",
+      "pushed_at": "2026-11-29T21:13:17Z",
       "topics": [],
-      "rank": 317,
+      "rank": 337,
       "needs_review": false
     },
     {
@@ -7536,11 +7991,11 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Python",
-      "stars": 6344,
+      "stars": 6348,
       "archived": false,
       "pushed_at": "2026-07-30T14:11:22Z",
       "topics": [],
-      "rank": 318,
+      "rank": 338,
       "needs_review": false
     },
     {
@@ -7551,9 +8006,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "Swift",
-      "stars": 8809,
+      "stars": 8856,
       "archived": false,
-      "pushed_at": "2026-11-23T00:21:11Z",
+      "pushed_at": "2026-11-29T13:39:00Z",
       "topics": [
         "editor",
         "ios",
@@ -7569,7 +8024,7 @@
         "swift",
         "typora-alternative"
       ],
-      "rank": 319,
+      "rank": 339,
       "needs_review": false
     },
     {
@@ -7580,9 +8035,9 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "TypeScript",
-      "stars": 9640,
+      "stars": 9678,
       "archived": false,
-      "pushed_at": "2026-11-21T14:15:02Z",
+      "pushed_at": "2026-11-27T08:26:58Z",
       "topics": [
         "astro",
         "docs-generator",
@@ -7590,7 +8045,7 @@
         "starlight",
         "static-site-generator"
       ],
-      "rank": 320,
+      "rank": 340,
       "needs_review": false
     },
     {
@@ -7601,7 +8056,7 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "Python",
-      "stars": 27642,
+      "stars": 27653,
       "archived": false,
       "pushed_at": "2026-11-19T19:51:06Z",
       "topics": [
@@ -7612,7 +8067,7 @@
         "plugins",
         "theme"
       ],
-      "rank": 321,
+      "rank": 341,
       "needs_review": false
     },
     {
@@ -7623,7 +8078,7 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "TypeScript",
-      "stars": 18521,
+      "stars": 18537,
       "archived": false,
       "pushed_at": "2026-11-12T11:19:50Z",
       "topics": [
@@ -7633,7 +8088,7 @@
         "vite",
         "vue"
       ],
-      "rank": 322,
+      "rank": 342,
       "needs_review": false
     },
     {
@@ -7646,7 +8101,7 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 16526,
+      "stars": 16659,
       "archived": false,
       "pushed_at": "2026-11-20T21:07:02Z",
       "topics": [
@@ -7656,7 +8111,7 @@
         "email",
         "mail"
       ],
-      "rank": 323,
+      "rank": 343,
       "needs_review": false
     },
     {
@@ -7670,9 +8125,9 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 62125,
+      "stars": 63448,
       "archived": false,
-      "pushed_at": "2026-11-20T02:15:08Z",
+      "pushed_at": "2026-11-26T17:57:51Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -7695,7 +8150,7 @@
         "seo",
         "skill-md"
       ],
-      "rank": 324,
+      "rank": 344,
       "needs_review": false
     },
     {
@@ -7708,9 +8163,9 @@
         "Skill"
       ],
       "language": "Shell",
-      "stars": 324488,
+      "stars": 329962,
       "archived": false,
-      "pushed_at": "2026-11-03T23:24:58Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "topics": [
         "ai",
         "brainstorming",
@@ -7721,7 +8176,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "rank": 325,
+      "rank": 345,
       "needs_review": false
     },
     {
@@ -7736,9 +8191,9 @@
         "Claude"
       ],
       "language": "Shell",
-      "stars": 22270,
+      "stars": 22399,
       "archived": false,
-      "pushed_at": "2026-11-18T12:00:26Z",
+      "pushed_at": "2026-11-29T09:09:15Z",
       "topics": [
         "agency-orchestrator",
         "agent-definitions",
@@ -7760,7 +8215,7 @@
         "workbuddy",
         "workflow"
       ],
-      "rank": 326,
+      "rank": 346,
       "needs_review": false
     },
     {
@@ -7773,11 +8228,11 @@
         "公众号"
       ],
       "language": "Python",
-      "stars": 24335,
+      "stars": 24516,
       "archived": false,
       "pushed_at": "2026-01-13T00:59:23Z",
       "topics": [],
-      "rank": 327,
+      "rank": 347,
       "needs_review": false
     },
     {
@@ -7791,9 +8246,9 @@
         "自托管"
       ],
       "language": "Python",
-      "stars": 13926,
+      "stars": 14086,
       "archived": false,
-      "pushed_at": "2026-11-22T19:38:46Z",
+      "pushed_at": "2026-11-29T06:41:03Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -7816,7 +8271,7 @@
         "stock-market",
         "technical-analysis"
       ],
-      "rank": 328,
+      "rank": 348,
       "needs_review": false
     },
     {
@@ -7829,7 +8284,7 @@
         "Skill"
       ],
       "language": "HTML",
-      "stars": 30292,
+      "stars": 30621,
       "archived": false,
       "pushed_at": "2026-10-30T12:45:28Z",
       "topics": [
@@ -7845,7 +8300,7 @@
         "swiss-design",
         "web-ppt"
       ],
-      "rank": 329,
+      "rank": 349,
       "needs_review": false
     },
     {
@@ -7858,7 +8313,7 @@
         "Skill"
       ],
       "language": "TypeScript",
-      "stars": 27816,
+      "stars": 28055,
       "archived": false,
       "pushed_at": "2026-11-20T05:47:41Z",
       "topics": [
@@ -7867,7 +8322,7 @@
         "codex-skills",
         "openclaw-skills"
       ],
-      "rank": 330,
+      "rank": 350,
       "needs_review": false
     },
     {
@@ -7878,7 +8333,7 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "Swift",
-      "stars": 543,
+      "stars": 545,
       "archived": false,
       "pushed_at": "2026-10-30T02:16:40Z",
       "topics": [
@@ -7896,7 +8351,7 @@
         "video-compression",
         "webp"
       ],
-      "rank": 331,
+      "rank": 351,
       "needs_review": false
     },
     {
@@ -7909,11 +8364,11 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 3289,
+      "stars": 3299,
       "archived": false,
       "pushed_at": "2026-10-09T04:50:49Z",
       "topics": [],
-      "rank": 332,
+      "rank": 352,
       "needs_review": false
     },
     {
@@ -7924,9 +8379,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "Python",
-      "stars": 265533,
+      "stars": 267033,
       "archived": false,
-      "pushed_at": "2026-11-23T08:59:51Z",
+      "pushed_at": "2026-11-30T02:11:47Z",
       "topics": [
         "ai",
         "ai-agent",
@@ -7942,7 +8397,7 @@
         "nous-research",
         "openai"
       ],
-      "rank": 333,
+      "rank": 353,
       "needs_review": false
     },
     {
@@ -7955,9 +8410,9 @@
         "Claude"
       ],
       "language": "Go",
-      "stars": 46482,
+      "stars": 46790,
       "archived": false,
-      "pushed_at": "2026-11-23T03:47:36Z",
+      "pushed_at": "2026-11-30T02:42:21Z",
       "topics": [
         "2api",
         "antigravity2api",
@@ -7969,7 +8424,7 @@
         "crs2",
         "gemini"
       ],
-      "rank": 334,
+      "rank": 354,
       "needs_review": false
     },
     {
@@ -7984,9 +8439,9 @@
         "Claude"
       ],
       "language": "JavaScript",
-      "stars": 8997,
+      "stars": 9016,
       "archived": false,
-      "pushed_at": "2026-11-23T07:54:28Z",
+      "pushed_at": "2026-11-26T08:36:13Z",
       "topics": [
         "aicoding",
         "antigravity",
@@ -7997,7 +8452,7 @@
         "kiro",
         "openai"
       ],
-      "rank": 335,
+      "rank": 355,
       "needs_review": false
     },
     {
@@ -8013,7 +8468,7 @@
         "Claude"
       ],
       "language": "HTML",
-      "stars": 30574,
+      "stars": 31249,
       "archived": false,
       "pushed_at": "2026-11-23T06:13:20Z",
       "topics": [
@@ -8038,7 +8493,7 @@
         "slides",
         "ui-design"
       ],
-      "rank": 336,
+      "rank": 356,
       "needs_review": false
     },
     {
@@ -8049,7 +8504,7 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "TypeScript",
-      "stars": 21876,
+      "stars": 22358,
       "archived": false,
       "pushed_at": "2026-11-22T04:42:27Z",
       "topics": [
@@ -8060,7 +8515,7 @@
         "stock-market",
         "tailwindcss"
       ],
-      "rank": 337,
+      "rank": 357,
       "needs_review": false
     },
     {
@@ -8071,9 +8526,9 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 14008,
+      "stars": 14454,
       "archived": false,
-      "pushed_at": "2026-11-23T08:07:38Z",
+      "pushed_at": "2026-11-29T14:09:26Z",
       "topics": [
         "ai",
         "aion",
@@ -8088,7 +8543,7 @@
         "mistral",
         "openrouter"
       ],
-      "rank": 338,
+      "rank": 358,
       "needs_review": false
     },
     {
@@ -8099,7 +8554,7 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": null,
-      "stars": 128703,
+      "stars": 129813,
       "archived": false,
       "pushed_at": "2026-10-28T15:45:40Z",
       "topics": [
@@ -8113,7 +8568,7 @@
         "vibe-design",
         "vibecoding"
       ],
-      "rank": 339,
+      "rank": 359,
       "needs_review": false
     },
     {
@@ -8152,7 +8607,7 @@
         "web-scraper",
         "websocket"
       ],
-      "rank": 340,
+      "rank": 360,
       "needs_review": false
     },
     {
@@ -8165,11 +8620,11 @@
         "Skill"
       ],
       "language": "HTML",
-      "stars": 2401,
+      "stars": 2420,
       "archived": false,
       "pushed_at": "2026-04-15T16:41:26Z",
       "topics": [],
-      "rank": 341,
+      "rank": 361,
       "needs_review": false
     },
     {
@@ -8180,11 +8635,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": null,
-      "stars": 6353,
+      "stars": 6376,
       "archived": false,
       "pushed_at": "2026-08-31T15:14:51Z",
       "topics": [],
-      "rank": 342,
+      "rank": 362,
       "needs_review": false
     },
     {
@@ -8195,7 +8650,7 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "C",
-      "stars": 31942,
+      "stars": 31957,
       "archived": false,
       "pushed_at": "2024-06-20T06:21:11Z",
       "topics": [
@@ -8204,7 +8659,7 @@
         "mytv",
         "tv"
       ],
-      "rank": 343,
+      "rank": 363,
       "needs_review": false
     },
     {
@@ -8215,9 +8670,9 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "JavaScript",
-      "stars": 28951,
+      "stars": 29018,
       "archived": false,
-      "pushed_at": "2026-11-23T08:26:30Z",
+      "pushed_at": "2026-11-30T02:26:29Z",
       "topics": [
         "china",
         "converter",
@@ -8234,7 +8689,7 @@
         "txt",
         "workers"
       ],
-      "rank": 344,
+      "rank": 364,
       "needs_review": false
     },
     {
@@ -8249,7 +8704,7 @@
       "archived": false,
       "pushed_at": "2025-05-25T10:11:34Z",
       "topics": [],
-      "rank": 345,
+      "rank": 365,
       "needs_review": false
     },
     {
@@ -8260,11 +8715,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Kotlin",
-      "stars": 1872,
+      "stars": 1871,
       "archived": true,
       "pushed_at": "2025-09-06T03:48:19Z",
       "topics": [],
-      "rank": 346,
+      "rank": 366,
       "needs_review": false
     },
     {
@@ -8277,9 +8732,9 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 7924,
+      "stars": 8023,
       "archived": false,
-      "pushed_at": "2026-11-23T04:45:56Z",
+      "pushed_at": "2026-11-29T04:46:21Z",
       "topics": [
         "cache-cleaner",
         "cleanmymac",
@@ -8301,7 +8756,7 @@
         "system-cleaner",
         "xcode-cleaner"
       ],
-      "rank": 347,
+      "rank": 367,
       "needs_review": false
     },
     {
@@ -8315,7 +8770,7 @@
         "Claude"
       ],
       "language": null,
-      "stars": 1513,
+      "stars": 1521,
       "archived": false,
       "pushed_at": "2026-10-20T03:24:44Z",
       "topics": [
@@ -8331,7 +8786,7 @@
         "second-brain",
         "tutorial"
       ],
-      "rank": 348,
+      "rank": 368,
       "needs_review": false
     },
     {
@@ -8344,7 +8799,7 @@
         "Skill"
       ],
       "language": "Python",
-      "stars": 38861,
+      "stars": 39328,
       "archived": false,
       "pushed_at": "2026-11-21T09:57:56Z",
       "topics": [
@@ -8369,7 +8824,7 @@
         "prompt-engineering",
         "skills"
       ],
-      "rank": 349,
+      "rank": 369,
       "needs_review": false
     },
     {
@@ -8380,7 +8835,7 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Python",
-      "stars": 5090,
+      "stars": 5096,
       "archived": false,
       "pushed_at": "2026-10-20T03:23:59Z",
       "topics": [
@@ -8395,7 +8850,7 @@
         "pdf",
         "tutorial"
       ],
-      "rank": 350,
+      "rank": 370,
       "needs_review": false
     },
     {
@@ -8408,7 +8863,7 @@
         "Skill"
       ],
       "language": null,
-      "stars": 10814,
+      "stars": 10842,
       "archived": false,
       "pushed_at": "2026-10-13T06:56:37Z",
       "topics": [
@@ -8433,7 +8888,7 @@
         "prompt-engineering",
         "skills"
       ],
-      "rank": 351,
+      "rank": 371,
       "needs_review": false
     },
     {
@@ -8444,11 +8899,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "Python",
-      "stars": 12571,
+      "stars": 12575,
       "archived": false,
-      "pushed_at": "2026-11-22T00:29:05Z",
+      "pushed_at": "2026-11-27T10:13:13Z",
       "topics": [],
-      "rank": 352,
+      "rank": 372,
       "needs_review": false
     },
     {
@@ -8459,11 +8914,11 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": null,
-      "stars": 654,
+      "stars": 692,
       "archived": false,
       "pushed_at": "2026-04-08T03:26:49Z",
       "topics": [],
-      "rank": 353,
+      "rank": 373,
       "needs_review": false
     },
     {
@@ -8477,9 +8932,9 @@
         "Windows"
       ],
       "language": "TypeScript",
-      "stars": 37278,
+      "stars": 37680,
       "archived": false,
-      "pushed_at": "2026-11-22T16:01:15Z",
+      "pushed_at": "2026-11-29T11:24:09Z",
       "topics": [
         "electron",
         "free",
@@ -8490,7 +8945,7 @@
         "screen-studio",
         "windows"
       ],
-      "rank": 354,
+      "rank": 374,
       "needs_review": false
     },
     {
@@ -8501,11 +8956,11 @@
       "category": "视频、动画与短剧",
       "tags": [],
       "language": "TypeScript",
-      "stars": 17859,
+      "stars": 18108,
       "archived": false,
       "pushed_at": "2026-11-21T08:22:40Z",
       "topics": [],
-      "rank": 355,
+      "rank": 375,
       "needs_review": false
     },
     {
@@ -8516,44 +8971,50 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "Shell",
-      "stars": 169860,
+      "stars": 171809,
       "archived": false,
       "pushed_at": "2026-11-09T00:27:04Z",
       "topics": [],
-      "rank": 356,
+      "rank": 376,
       "needs_review": false
     },
     {
       "name": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "description_source": "GitHub 简介",
       "category": "视频、动画与短剧",
       "tags": [
+        "MCP",
         "小红书"
       ],
       "language": "Python",
-      "stars": 13913,
+      "stars": 18745,
       "archived": false,
-      "pushed_at": "2026-11-23T08:52:18Z",
+      "pushed_at": "2026-11-30T02:39:06Z",
       "topics": [
         "ai-agent",
         "ai-video-editor",
+        "claude-code",
         "content-repurposing",
         "desktop-app",
         "douyin",
         "instagram-reels",
+        "local-first",
         "mcp",
+        "mcp-server",
         "open-source",
+        "opusclip-alternative",
         "podcast",
         "subtitles",
         "tiktok",
         "video-clipping",
         "video-editing-software",
+        "whisper",
         "xiaohongshu",
         "youtube-shorts"
       ],
-      "rank": 357,
+      "rank": 377,
       "needs_review": false
     },
     {
@@ -8566,15 +9027,18 @@
         "MCP",
         "公众号"
       ],
-      "language": "Python",
-      "stars": 63817,
+      "language": "TypeScript",
+      "stars": 63962,
       "archived": false,
-      "pushed_at": "2026-11-21T06:19:01Z",
+      "pushed_at": "2026-11-29T13:23:53Z",
       "topics": [
         "ai",
         "bark",
         "data-analysis",
+        "dingding",
         "docker",
+        "email",
+        "feishu",
         "hot-news",
         "llm",
         "mail",
@@ -8587,10 +9051,9 @@
         "rss",
         "trending-topics",
         "web-search",
-        "wechat",
-        "wework"
+        "wechat"
       ],
-      "rank": 358,
+      "rank": 378,
       "needs_review": false
     },
     {
@@ -8603,11 +9066,11 @@
         "macOS"
       ],
       "language": "Swift",
-      "stars": 1847,
+      "stars": 1850,
       "archived": false,
       "pushed_at": "2026-08-02T03:42:15Z",
       "topics": [],
-      "rank": 359,
+      "rank": 379,
       "needs_review": false
     },
     {
@@ -8621,15 +9084,15 @@
         "Windows"
       ],
       "language": "Dart",
-      "stars": 10679,
+      "stars": 10873,
       "archived": false,
-      "pushed_at": "2026-11-22T06:38:43Z",
+      "pushed_at": "2026-11-30T01:41:54Z",
       "topics": [
         "clash",
         "clashmi",
         "mihomo"
       ],
-      "rank": 360,
+      "rank": 380,
       "needs_review": false
     },
     {
@@ -8643,15 +9106,15 @@
         "小红书"
       ],
       "language": "Go",
-      "stars": 17290,
+      "stars": 17386,
       "archived": false,
-      "pushed_at": "2026-11-23T04:37:47Z",
+      "pushed_at": "2026-11-25T17:52:37Z",
       "topics": [
         "mcp",
         "mcp-server",
         "xiaohongshu-mcp"
       ],
-      "rank": 361,
+      "rank": 381,
       "needs_review": false
     },
     {
@@ -8664,9 +9127,9 @@
         "Skill"
       ],
       "language": null,
-      "stars": 53944,
+      "stars": 54052,
       "archived": false,
-      "pushed_at": "2026-11-18T14:56:54Z",
+      "pushed_at": "2026-11-29T11:41:24Z",
       "topics": [
         "agent-skills",
         "awesome",
@@ -8681,7 +9144,7 @@
         "openclaw",
         "openclaw-skills"
       ],
-      "rank": 362,
+      "rank": 382,
       "needs_review": false
     },
     {
@@ -8692,7 +9155,7 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 8484,
+      "stars": 8503,
       "archived": false,
       "pushed_at": "2026-11-02T05:17:15Z",
       "topics": [
@@ -8704,7 +9167,7 @@
         "vmess-ws-tls",
         "xray"
       ],
-      "rank": 363,
+      "rank": 383,
       "needs_review": false
     },
     {
@@ -8715,7 +9178,7 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "HTML",
-      "stars": 6244,
+      "stars": 6245,
       "archived": false,
       "pushed_at": "2026-10-11T10:51:37Z",
       "topics": [
@@ -8726,7 +9189,7 @@
         "vless",
         "vmess"
       ],
-      "rank": 364,
+      "rank": 384,
       "needs_review": false
     },
     {
@@ -8737,34 +9200,40 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Python",
-      "stars": 16738,
+      "stars": 16774,
       "archived": false,
-      "pushed_at": "2026-10-18T06:30:32Z",
+      "pushed_at": "2026-11-26T12:24:45Z",
       "topics": [],
-      "rank": 365,
+      "rank": 385,
       "needs_review": false
     },
     {
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open source Granola AI Alternative",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_source": "GitHub 简介",
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "Rust",
-      "stars": 9967,
+      "stars": 10032,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:33Z",
+      "pushed_at": "2026-11-30T02:12:39Z",
       "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
         "local-first",
+        "mcp",
+        "meeting-notes",
         "notetaking",
         "open-source",
-        "react",
+        "privacy",
         "rust",
-        "tauri",
-        "typescript"
+        "sqlite",
+        "typescript",
+        "whisper"
       ],
-      "rank": 366,
+      "rank": 386,
       "needs_review": false
     },
     {
@@ -8775,11 +9244,11 @@
       "category": "视觉设计、图表与 3D",
       "tags": [],
       "language": "TypeScript",
-      "stars": 1846,
+      "stars": 1845,
       "archived": false,
       "pushed_at": "2025-09-16T15:14:05Z",
       "topics": [],
-      "rank": 367,
+      "rank": 387,
       "needs_review": false
     },
     {
@@ -8790,11 +9259,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "TypeScript",
-      "stars": 2147,
+      "stars": 2161,
       "archived": false,
       "pushed_at": "2026-11-12T17:58:07Z",
       "topics": [],
-      "rank": 368,
+      "rank": 388,
       "needs_review": false
     },
     {
@@ -8805,9 +9274,9 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Python",
-      "stars": 20521,
+      "stars": 21241,
       "archived": false,
-      "pushed_at": "2026-10-10T07:39:16Z",
+      "pushed_at": "2026-11-29T11:38:30Z",
       "topics": [
         "ai",
         "ai-assistant",
@@ -8823,7 +9292,7 @@
         "xianyu",
         "xianyu-bot"
       ],
-      "rank": 369,
+      "rank": 389,
       "needs_review": false
     },
     {
@@ -8834,9 +9303,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "Python",
-      "stars": 48518,
+      "stars": 48802,
       "archived": false,
-      "pushed_at": "2026-11-23T00:35:39Z",
+      "pushed_at": "2026-11-30T00:36:19Z",
       "topics": [
         "ai",
         "angular",
@@ -8851,7 +9320,7 @@
         "optical-character-recognition",
         "pdf"
       ],
-      "rank": 370,
+      "rank": 390,
       "needs_review": false
     },
     {
@@ -8866,7 +9335,7 @@
       "archived": false,
       "pushed_at": "2026-11-15T17:47:42Z",
       "topics": [],
-      "rank": 371,
+      "rank": 391,
       "needs_review": false
     },
     {
@@ -8880,11 +9349,11 @@
         "Claude"
       ],
       "language": "TypeScript",
-      "stars": 12556,
+      "stars": 12565,
       "archived": false,
       "pushed_at": "2026-01-06T13:05:39Z",
       "topics": [],
-      "rank": 372,
+      "rank": 392,
       "needs_review": false
     },
     {
@@ -8895,9 +9364,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "TypeScript",
-      "stars": 26594,
+      "stars": 26811,
       "archived": false,
-      "pushed_at": "2026-11-23T08:55:01Z",
+      "pushed_at": "2026-11-29T22:40:54Z",
       "topics": [
         "calibre",
         "calibre-plugin",
@@ -8920,7 +9389,7 @@
         "tts",
         "webdav"
       ],
-      "rank": 373,
+      "rank": 393,
       "needs_review": false
     },
     {
@@ -8934,9 +9403,9 @@
         "Windows"
       ],
       "language": "TypeScript",
-      "stars": 160073,
+      "stars": 161513,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:18Z",
+      "pushed_at": "2026-11-29T17:51:11Z",
       "topics": [
         "clash",
         "clash-meta",
@@ -8947,7 +9416,7 @@
         "tauri-app",
         "windows"
       ],
-      "rank": 374,
+      "rank": 394,
       "needs_review": false
     },
     {
@@ -8958,9 +9427,9 @@
       "category": "投资、交易与财务",
       "tags": [],
       "language": "PHP",
-      "stars": 10333,
+      "stars": 10354,
       "archived": false,
-      "pushed_at": "2026-11-20T19:25:52Z",
+      "pushed_at": "2026-11-27T01:07:31Z",
       "topics": [
         "accounting",
         "akaunting",
@@ -8982,7 +9451,7 @@
         "payroll",
         "php"
       ],
-      "rank": 375,
+      "rank": 395,
       "needs_review": false
     },
     {
@@ -8993,7 +9462,7 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "TypeScript",
-      "stars": 25623,
+      "stars": 26209,
       "archived": false,
       "pushed_at": "2026-11-18T12:24:34Z",
       "topics": [
@@ -9005,7 +9474,7 @@
         "nextjs",
         "tv"
       ],
-      "rank": 376,
+      "rank": 396,
       "needs_review": false
     },
     {
@@ -9016,9 +9485,9 @@
       "category": "网站、博客与个人主页",
       "tags": [],
       "language": "TypeScript",
-      "stars": 55885,
+      "stars": 55956,
       "archived": false,
-      "pushed_at": "2026-11-23T08:57:24Z",
+      "pushed_at": "2026-11-30T02:08:03Z",
       "topics": [
         "blogging",
         "cms",
@@ -9029,7 +9498,7 @@
         "publishing",
         "web-application"
       ],
-      "rank": 377,
+      "rank": 397,
       "needs_review": false
     },
     {
@@ -9040,11 +9509,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Python",
-      "stars": 3124,
+      "stars": 3136,
       "archived": false,
       "pushed_at": "2026-07-09T11:44:49Z",
       "topics": [],
-      "rank": 378,
+      "rank": 398,
       "needs_review": false
     },
     {
@@ -9055,16 +9524,16 @@
       "category": "学习、生活与资源导航",
       "tags": [],
       "language": "Python",
-      "stars": 190682,
+      "stars": 191987,
       "archived": false,
-      "pushed_at": "2026-10-31T18:08:05Z",
+      "pushed_at": "2026-11-27T12:50:49Z",
       "topics": [
         "awesome",
         "github",
         "hellogithub",
         "python"
       ],
-      "rank": 379,
+      "rank": 399,
       "needs_review": false
     },
     {
@@ -9075,11 +9544,11 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Python",
-      "stars": 12134,
+      "stars": 12178,
       "archived": false,
-      "pushed_at": "2026-11-23T09:01:08Z",
+      "pushed_at": "2026-11-30T00:12:37Z",
       "topics": [],
-      "rank": 380,
+      "rank": 400,
       "needs_review": false
     },
     {
@@ -9090,11 +9559,11 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "TypeScript",
-      "stars": 12502,
+      "stars": 12508,
       "archived": true,
       "pushed_at": "2026-04-04T07:53:49Z",
       "topics": [],
-      "rank": 381,
+      "rank": 401,
       "needs_review": false
     },
     {
@@ -9105,9 +9574,9 @@
       "category": "音频、语音与翻译",
       "tags": [],
       "language": "TypeScript",
-      "stars": 578,
+      "stars": 581,
       "archived": false,
-      "pushed_at": "2026-11-17T12:12:11Z",
+      "pushed_at": "2026-11-30T02:39:53Z",
       "topics": [
         "apple",
         "baidu",
@@ -9128,7 +9597,7 @@
         "volcano",
         "youdao"
       ],
-      "rank": 382,
+      "rank": 402,
       "needs_review": false
     },
     {
@@ -9139,7 +9608,7 @@
       "category": "自托管、云服务与开发资源",
       "tags": [],
       "language": null,
-      "stars": 9868,
+      "stars": 9873,
       "archived": false,
       "pushed_at": "2026-06-13T12:44:49Z",
       "topics": [
@@ -9150,7 +9619,7 @@
         "dockerhub",
         "proxy"
       ],
-      "rank": 383,
+      "rank": 403,
       "needs_review": false
     },
     {
@@ -9161,7 +9630,7 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Shell",
-      "stars": 29916,
+      "stars": 29935,
       "archived": false,
       "pushed_at": "2026-01-15T00:50:11Z",
       "topics": [
@@ -9169,7 +9638,7 @@
         "v2ray",
         "vmess"
       ],
-      "rank": 384,
+      "rank": 404,
       "needs_review": false
     },
     {
@@ -9180,11 +9649,11 @@
       "category": "桌面、系统与实用工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 973,
+      "stars": 976,
       "archived": false,
       "pushed_at": "2025-10-10T13:03:17Z",
       "topics": [],
-      "rank": 385,
+      "rank": 405,
       "needs_review": false
     },
     {
@@ -9195,7 +9664,7 @@
       "category": "影音、下载与媒体库",
       "tags": [],
       "language": "Svelte",
-      "stars": 46800,
+      "stars": 47636,
       "archived": false,
       "pushed_at": "2026-04-06T11:59:56Z",
       "topics": [
@@ -9218,7 +9687,7 @@
         "youtube",
         "youtube-downloader"
       ],
-      "rank": 386,
+      "rank": 406,
       "needs_review": false
     },
     {
@@ -9237,7 +9706,7 @@
         "mihomo",
         "sing-box"
       ],
-      "rank": 387,
+      "rank": 407,
       "needs_review": false
     },
     {
@@ -9250,24 +9719,24 @@
         "Cloudflare"
       ],
       "language": "JavaScript",
-      "stars": 7507,
+      "stars": 7505,
       "archived": true,
       "pushed_at": "2026-06-25T09:23:11Z",
       "topics": [],
-      "rank": 388,
+      "rank": 408,
       "needs_review": false
     },
     {
-      "name": "chen08209/FlClash",
-      "url": "https://github.com/chen08209/FlClash",
+      "name": "concord-net/FlClash",
+      "url": "https://github.com/concord-net/FlClash",
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "description_source": "GitHub 简介",
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "Dart",
-      "stars": 64889,
+      "stars": 66411,
       "archived": false,
-      "pushed_at": "2026-11-22T14:58:31Z",
+      "pushed_at": "2026-11-26T07:58:26Z",
       "topics": [
         "clash",
         "clash-meta",
@@ -9279,7 +9748,7 @@
         "vless",
         "vpn"
       ],
-      "rank": 389,
+      "rank": 409,
       "needs_review": false
     },
     {
@@ -9290,7 +9759,7 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "Dart",
-      "stars": 79399,
+      "stars": 79775,
       "archived": false,
       "pushed_at": "2026-11-15T11:08:51Z",
       "topics": [
@@ -9307,7 +9776,7 @@
         "team-collaboration",
         "wiki"
       ],
-      "rank": 390,
+      "rank": 410,
       "needs_review": false
     },
     {
@@ -9318,9 +9787,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "TypeScript",
-      "stars": 6732,
+      "stars": 6741,
       "archived": false,
-      "pushed_at": "2026-11-20T16:30:52Z",
+      "pushed_at": "2026-11-27T18:52:56Z",
       "topics": [
         "encrypted",
         "evernote",
@@ -9331,7 +9800,7 @@
         "secure",
         "snippets"
       ],
-      "rank": 391,
+      "rank": 411,
       "needs_review": false
     },
     {
@@ -9342,9 +9811,9 @@
       "category": "知识管理、阅读与信息订阅",
       "tags": [],
       "language": "TypeScript",
-      "stars": 39338,
+      "stars": 39393,
       "archived": false,
-      "pushed_at": "2026-11-19T01:24:58Z",
+      "pushed_at": "2026-11-30T02:41:55Z",
       "topics": [
         "ai",
         "reader",
@@ -9352,7 +9821,7 @@
         "rss-reader",
         "rsshub"
       ],
-      "rank": 392,
+      "rank": 412,
       "needs_review": false
     },
     {
@@ -9365,7 +9834,7 @@
         "Windows"
       ],
       "language": "TypeScript",
-      "stars": 8382,
+      "stars": 8375,
       "archived": true,
       "pushed_at": "2026-06-30T04:31:48Z",
       "topics": [
@@ -9390,7 +9859,7 @@
         "wireguard-ui",
         "zerotrust"
       ],
-      "rank": 393,
+      "rank": 413,
       "needs_review": false
     },
     {
@@ -9404,9 +9873,9 @@
         "Windows"
       ],
       "language": "C#",
-      "stars": 121214,
+      "stars": 121757,
       "archived": false,
-      "pushed_at": "2026-11-23T08:04:15Z",
+      "pushed_at": "2026-11-28T06:15:03Z",
       "topics": [
         "proxy",
         "shadowsocks",
@@ -9420,7 +9889,7 @@
         "xray",
         "xtls"
       ],
-      "rank": 394,
+      "rank": 414,
       "needs_review": false
     },
     {
@@ -9431,9 +9900,9 @@
       "category": "网络、代理与连接工具",
       "tags": [],
       "language": "JavaScript",
-      "stars": 49876,
+      "stars": 50174,
       "archived": false,
-      "pushed_at": "2026-11-11T18:32:24Z",
+      "pushed_at": "2026-11-26T17:00:29Z",
       "topics": [
         "shadowsocks",
         "shadowsocks-ws-tls",
@@ -9441,7 +9910,7 @@
         "vless",
         "vless-ws-tls"
       ],
-      "rank": 395,
+      "rank": 415,
       "needs_review": false
     },
     {
@@ -9452,7 +9921,7 @@
       "category": "AI 编程与模型工具",
       "tags": [],
       "language": "TypeScript",
-      "stars": 4912,
+      "stars": 4916,
       "archived": false,
       "pushed_at": "2026-04-16T12:41:42Z",
       "topics": [
@@ -9465,7 +9934,7 @@
         "google",
         "google-api"
       ],
-      "rank": 396,
+      "rank": 416,
       "needs_review": false
     },
     {
@@ -9478,7 +9947,7 @@
         "MCP"
       ],
       "language": "TypeScript",
-      "stars": 6047,
+      "stars": 6049,
       "archived": false,
       "pushed_at": "2026-10-26T23:18:05Z",
       "topics": [
@@ -9491,7 +9960,7 @@
         "ide",
         "vscode"
       ],
-      "rank": 397,
+      "rank": 417,
       "needs_review": false
     },
     {
@@ -9502,9 +9971,9 @@
       "category": "Agent 框架与通用 Skills",
       "tags": [],
       "language": "TypeScript",
-      "stars": 86024,
+      "stars": 86270,
       "archived": false,
-      "pushed_at": "2026-11-23T08:46:10Z",
+      "pushed_at": "2026-11-30T02:51:20Z",
       "topics": [
         "agent",
         "agent-collaboration",
@@ -9517,7 +9986,7 @@
         "super-agent",
         "task-management"
       ],
-      "rank": 398,
+      "rank": 418,
       "needs_review": false
     },
     {
@@ -9530,9 +9999,9 @@
         "自托管"
       ],
       "language": "TypeScript",
-      "stars": 47348,
+      "stars": 47458,
       "archived": false,
-      "pushed_at": "2026-11-23T08:59:06Z",
+      "pushed_at": "2026-11-30T02:52:28Z",
       "topics": [
         "agentic-ai",
         "ai-agent",
@@ -9546,7 +10015,7 @@
         "siyuan",
         "workspace"
       ],
-      "rank": 399,
+      "rank": 419,
       "needs_review": false
     }
   ]
