@@ -272,5 +272,47 @@
       "crhywun/g1-acq"
     ],
     "initial": false
+  },
+  {
+    "at": "2026-12-07 10:36",
+    "total": 450,
+    "added": [
+      "Adrianchen916/swatch-spin-4k",
+      "Daniel-Sunhelong/ai_goge",
+      "Duoasa/QuotaView",
+      "EL4CTEO/blender-skills",
+      "Kevin2651486613/a7r3-ram-extension-menu",
+      "Mashiro0619/PerPay",
+      "RX-003/g1-multiline-research",
+      "alchaincyf/huashu-douyin-kit",
+      "bmz404/ReelCue",
+      "cathrynlavery/diagram-design",
+      "ffroliva/gflow-cli",
+      "havenicec/google-qr-sms-helper",
+      "huladabang/luci-theme-maofan",
+      "imbbbbb/bb-cast",
+      "isjiamu/gzh-design-skill",
+      "jackwener/OpenCLI",
+      "joeseesun/qiaomu-mondo-poster-design",
+      "joeseesun/qiaomu-ui-learn-agy",
+      "larashero3-dotcom/lieflat-code-video",
+      "mcncarl/yichen-skills",
+      "mytv-android/myDV",
+      "nevertoday/xxd-notify",
+      "orange2ai/renwei-writing",
+      "scenario-labs/blender-plugin",
+      "stablyai/orca",
+      "teng-lin/notebooklm-py",
+      "vastxie/swatch-spin-4k",
+      "wifiway123/gl-country",
+      "xiazhuo123456789/vibe-knowledge-video",
+      "zahT3/china"
+    ],
+    "removed": [
+      "babygoton/WorkDaddy",
+      "debpalash/VoiceStudio",
+      "samqin123/MoonTV"
+    ],
+    "initial": false
   }
 ]
