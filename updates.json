@@ -314,5 +314,55 @@
       "samqin123/MoonTV"
     ],
     "initial": false
+  },
+  {
+    "at": "2026-12-14 17:39",
+    "total": 489,
+    "added": [
+      "10291124jcjc-dotcom/history-bio-reel-skill",
+      "DouyinFE/semi-design",
+      "Evil0ctal/Douyin_TikTok_Download_API",
+      "JenkinWoo/sheeridVerify",
+      "KKKKhazix/khazix-skills",
+      "LewisOrton/tailremote",
+      "OpenSelena/libreget",
+      "Pawdroid/Free-servers",
+      "Sitoi/dailycheckin",
+      "Uki1206/muse-desk",
+      "XiaoyeCodes/code-animation-prompts",
+      "YyAdnBug/kitty-tools",
+      "aliasmode/aliasmode",
+      "bilalgursen/liquid-glass",
+      "cellinlab/bambu-print-lab",
+      "cloveric/tarobird",
+      "debpalash/VoiceStudio",
+      "derekfuture/livebook",
+      "fayazara/Screendrop",
+      "flowith-ai/awesome-gpt-6.3-astra",
+      "ibelick/skills",
+      "jub0t/Concat",
+      "langbot-app/LangBot",
+      "laogou717/dogsc",
+      "lonely-dance-lab/ai-video-guide",
+      "matthart1983/netwatch",
+      "mingzi206-gh/GemBridge",
+      "museaigen/awesome-muse-prompts",
+      "paipiange/gongzuotai",
+      "raphaelsalaja/pond",
+      "robbietilton/Editroom",
+      "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "samqin123/MoonTV",
+      "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "spin311/epic-free-games-claim",
+      "stackia/rtp2httpd",
+      "twobirdsfly/Hentai-Park",
+      "wanghongenpin/proxypin",
+      "zaylora/video-canvas",
+      "ziguishian/xhs-visual-director-skill"
+    ],
+    "removed": [
+      "changexbc/workbuddy-switch"
+    ],
+    "initial": false
   }
 ]
