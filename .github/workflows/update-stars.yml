@@ -19,7 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch public Stars and regenerate site
-        run: python3 update_stars.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          run: python3 update_stars.py
       - name: Verify generated files
         run: |
           python3 - <<'PY'
