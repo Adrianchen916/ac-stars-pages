@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""更新 AC 的公开 Stars；仅使用 Python 标准库，不需要 Token。"""
+"""更新 AC 的公开 Stars；仅使用 Python 标准库。Actions 里带 GITHUB_TOKEN 避免共享出口 IP 的未认证限流，本地无 Token 也能跑。"""
 import argparse, collections, datetime, json, os, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 
@@ -23,17 +23,21 @@ def fetch():
         url = f'https://api.github.com/users/{USER}/starred?per_page=100&page={page}&sort=created&direction=desc'
         # macOS 系统 curl 使用系统证书；Python 独立安装的证书库可能未配置。
         # 两种方式均保留 HTTPS 证书验证，不需要安装 Python 第三方包。
+        token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
+        auth = ['-H', f'Authorization: Bearer {token}'] if token else []
         if shutil.which('curl'):
             response = subprocess.run(['curl','--fail','--silent','--show-error','--location',
                                        '--connect-timeout','15','--max-time','45',
                                        '-H','Accept: application/vnd.github+json',
-                                       '-H','User-Agent: AC-Stars-Library',url],
+                                       '-H','User-Agent: AC-Stars-Library'] + auth + [url],
                                       capture_output=True, text=True, timeout=50)
             if response.returncode:
                 raise RuntimeError(response.stderr.strip() or 'GitHub 请求失败')
             batch = json.loads(response.stdout)
         else:
-            req = urllib.request.Request(url, headers={'Accept':'application/vnd.github+json', 'User-Agent':'AC-Stars-Library'})
+            headers = {'Accept':'application/vnd.github+json', 'User-Agent':'AC-Stars-Library'}
+            if token: headers['Authorization'] = f'Bearer {token}'
+                req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=45) as response:
                 batch = json.load(response)
         if not isinstance(batch, list): raise ValueError('GitHub 未返回仓库列表')
