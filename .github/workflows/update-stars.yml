@@ -21,7 +21,7 @@ jobs:
       - name: Fetch public Stars and regenerate site
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          run: python3 update_stars.py
+        run: python3 update_stars.py
       - name: Verify generated files
         run: |
           python3 - <<'PY'
