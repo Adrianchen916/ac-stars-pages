@@ -37,7 +37,7 @@ def fetch():
         else:
             headers = {'Accept':'application/vnd.github+json', 'User-Agent':'AC-Stars-Library'}
             if token: headers['Authorization'] = f'Bearer {token}'
-                req = urllib.request.Request(url, headers=headers)
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=45) as response:
                 batch = json.load(response)
         if not isinstance(batch, list): raise ValueError('GitHub 未返回仓库列表')
